@@ -1,0 +1,4 @@
+[
+  { "id": "demo-1", "prompt": "Demo spotting: which cranial nerve supplies the lateral rectus muscle?", "answer": "Abducens nerve (CN VI)", "topic": "Demo" },
+  { "id": "demo-2", "prompt": "Demo spotting: name the foramen that transmits the spinal cord.", "answer": "Foramen magnum", "topic": "Demo" }
+]
