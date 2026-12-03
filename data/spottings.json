@@ -1,0 +1,824 @@
+{
+ "categories": [
+  {
+   "id": "osteology",
+   "name": "Osteology",
+   "items": [
+    {
+     "id": "osteo-001",
+     "name": "Vertebral body"
+    },
+    {
+     "id": "osteo-002",
+     "name": "Vertebral arch"
+    },
+    {
+     "id": "osteo-003",
+     "name": "Upper vertebral notch",
+     "note": "superior"
+    },
+    {
+     "id": "osteo-004",
+     "name": "Lower vertebral notch",
+     "note": "inferior"
+    },
+    {
+     "id": "osteo-005",
+     "name": "Vertebral foramen"
+    },
+    {
+     "id": "osteo-006",
+     "name": "Spinous process"
+    },
+    {
+     "id": "osteo-007",
+     "name": "Transverse process"
+    },
+    {
+     "id": "osteo-008",
+     "name": "Superior articular process"
+    },
+    {
+     "id": "osteo-009",
+     "name": "Inferior articular process"
+    },
+    {
+     "id": "osteo-010",
+     "name": "Anterior arch of the 1st cervical vertebra"
+    },
+    {
+     "id": "osteo-011",
+     "name": "Fossa of the tooth of the 1st cervical vertebra"
+    },
+    {
+     "id": "osteo-012",
+     "name": "Posterior arch of the 1st cervical vertebra"
+    },
+    {
+     "id": "osteo-013",
+     "name": "Axial vertebrae tooth"
+    },
+    {
+     "id": "osteo-014",
+     "name": "Carotid tubercle of the VI cervical vertebra"
+    },
+    {
+     "id": "osteo-015",
+     "name": "Base of the sacrum"
+    },
+    {
+     "id": "osteo-016",
+     "name": "Ear-shaped surface of the sacrum"
+    },
+    {
+     "id": "osteo-017",
+     "name": "Apex of the sacrum"
+    },
+    {
+     "id": "osteo-018",
+     "name": "Pelvic sacral openings"
+    },
+    {
+     "id": "osteo-019",
+     "name": "Dorsal sacral foramen"
+    },
+    {
+     "id": "osteo-020",
+     "name": "Sacral canal"
+    },
+    {
+     "id": "osteo-021",
+     "name": "Rib head"
+    },
+    {
+     "id": "osteo-022",
+     "name": "Rib neck"
+    },
+    {
+     "id": "osteo-023",
+     "name": "Rib tubercle"
+    },
+    {
+     "id": "osteo-024",
+     "name": "Rib furrow"
+    },
+    {
+     "id": "osteo-025",
+     "name": "Tubercle of anterior scalene muscle (1 rib)"
+    },
+    {
+     "id": "osteo-026",
+     "name": "Groove of the subclavian artery (1 rib)"
+    },
+    {
+     "id": "osteo-027",
+     "name": "Groove of the subclavian vein (1 rib)"
+    },
+    {
+     "id": "osteo-028",
+     "name": "Sternum grip"
+    },
+    {
+     "id": "osteo-029",
+     "name": "Jugular notch of sternum"
+    },
+    {
+     "id": "osteo-030",
+     "name": "Body of sternum"
+    },
+    {
+     "id": "osteo-031",
+     "name": "Xiphoid process"
+    },
+    {
+     "id": "osteo-032",
+     "name": "Sternum angle"
+    },
+    {
+     "id": "osteo-033",
+     "name": "Frontal tubercle of the frontal bone"
+    },
+    {
+     "id": "osteo-034",
+     "name": "Glabella of the frontal bone"
+    },
+    {
+     "id": "osteo-035",
+     "name": "Supraorbital foramen (notch) of the frontal bone"
+    },
+    {
+     "id": "osteo-036",
+     "name": "The zygomatic process of the frontal bone"
+    },
+    {
+     "id": "osteo-037",
+     "name": "Fossa of the lacrimal gland of the frontal bone"
+    },
+    {
+     "id": "osteo-038",
+     "name": "Body of the sphenoid bone"
+    },
+    {
+     "id": "osteo-039",
+     "name": "Turkish saddle"
+    },
+    {
+     "id": "osteo-040",
+     "name": "Pituitary fossa"
+    },
+    {
+     "id": "osteo-041",
+     "name": "Back of the saddle of the sphenoid bone"
+    },
+    {
+     "id": "osteo-042",
+     "name": "Lesser wing of the sphenoid bone"
+    },
+    {
+     "id": "osteo-043",
+     "name": "Visual channel"
+    },
+    {
+     "id": "osteo-044",
+     "name": "Greater wing of the sphenoid bone"
+    },
+    {
+     "id": "osteo-045",
+     "name": "Round hole"
+    },
+    {
+     "id": "osteo-046",
+     "name": "Oval hole"
+    },
+    {
+     "id": "osteo-047",
+     "name": "Spinous foramen"
+    },
+    {
+     "id": "osteo-048",
+     "name": "Lacrimal bone"
+    },
+    {
+     "id": "osteo-049",
+     "name": "Coulter"
+    },
+    {
+     "id": "osteo-050",
+     "name": "Nasal bone"
+    },
+    {
+     "id": "osteo-051",
+     "name": "Pterygoid process of the sphenoid bone"
+    },
+    {
+     "id": "osteo-052",
+     "name": "Pterygoid canal of the sphenoid bone"
+    },
+    {
+     "id": "osteo-053",
+     "name": "Pterygoid fossa of the pterygoid process of the sphenoid bone"
+    },
+    {
+     "id": "osteo-054",
+     "name": "Basilar part of the occipital bone"
+    },
+    {
+     "id": "osteo-055",
+     "name": "Pharyngeal tubercle of occipital bone"
+    },
+    {
+     "id": "osteo-056",
+     "name": "Lateral part of the occipital bone"
+    },
+    {
+     "id": "osteo-057",
+     "name": "Occipital condyle"
+    },
+    {
+     "id": "osteo-058",
+     "name": "Hypoglossal canal"
+    },
+    {
+     "id": "osteo-059",
+     "name": "External occipital protuberance"
+    },
+    {
+     "id": "osteo-060",
+     "name": "Internal occipital protuberance"
+    },
+    {
+     "id": "osteo-061",
+     "name": "Large foramen magnum"
+    },
+    {
+     "id": "osteo-062",
+     "name": "Pyramid (stony part) of the temporal bone"
+    },
+    {
+     "id": "osteo-063",
+     "name": "Mastoid process of the temporal bone"
+    },
+    {
+     "id": "osteo-064",
+     "name": "Roof of the tympanic cavity of the temporal bone"
+    },
+    {
+     "id": "osteo-065",
+     "name": "Trigeminal depression of the pyramid of the temporal bone"
+    },
+    {
+     "id": "osteo-066",
+     "name": "Internal auditory canal and internal auditory meatus"
+    },
+    {
+     "id": "osteo-067",
+     "name": "The zygomatic process of the temporal bone"
+    },
+    {
+     "id": "osteo-068",
+     "name": "Mandibular fossa of the temporal bone"
+    },
+    {
+     "id": "osteo-069",
+     "name": "Carotid canal of the temporal bone"
+    },
+    {
+     "id": "osteo-070",
+     "name": "External opening of the carotid canal"
+    },
+    {
+     "id": "osteo-071",
+     "name": "Internal opening of the carotid canal"
+    },
+    {
+     "id": "osteo-072",
+     "name": "Musculo-tubal canal of the temporal bone"
+    },
+    {
+     "id": "osteo-073",
+     "name": "Orbital plate of the ethmoid bone",
+     "note": "cribriform plate"
+    },
+    {
+     "id": "osteo-074",
+     "name": "Superior orbital fissure",
+     "note": "sphenoid"
+    },
+    {
+     "id": "osteo-075",
+     "name": "Inferior orbital fissure"
+    },
+    {
+     "id": "osteo-076",
+     "name": "Body of the upper jaw"
+    },
+    {
+     "id": "osteo-077",
+     "name": "Orbital surface, upper jaw"
+    },
+    {
+     "id": "osteo-078",
+     "name": "Infraorbital groove of the upper jaw"
+    },
+    {
+     "id": "osteo-079",
+     "name": "Infraorbital foramen of the upper jaw"
+    },
+    {
+     "id": "osteo-080",
+     "name": "Tubercle of the upper jaw",
+     "note": "maxillary tuberosity"
+    },
+    {
+     "id": "osteo-081",
+     "name": "Lacrimal groove of the upper jaw"
+    },
+    {
+     "id": "osteo-082",
+     "name": "Cleft maxillary sinus (entrance to the maxillary sinus)",
+     "note": "maxillary sinus"
+    },
+    {
+     "id": "osteo-083",
+     "name": "Frontal process of the maxilla"
+    },
+    {
+     "id": "osteo-084",
+     "name": "The zygomatic process of the upper jaw"
+    },
+    {
+     "id": "osteo-085",
+     "name": "Palatine process of maxilla"
+    },
+    {
+     "id": "osteo-086",
+     "name": "Perpendicular plate of the palatine bone (on the skull)"
+    },
+    {
+     "id": "osteo-087",
+     "name": "Horizontal plate of the palatine bone (on the skull)"
+    },
+    {
+     "id": "osteo-088",
+     "name": "Body of the lower jaw"
+    },
+    {
+     "id": "osteo-089",
+     "name": "Chin protrusion of the lower jaw"
+    },
+    {
+     "id": "osteo-090",
+     "name": "Digastric fossa of the mandible"
+    },
+    {
+     "id": "osteo-091",
+     "name": "Maxillofacial line of the mandible",
+     "note": "oblique line"
+    },
+    {
+     "id": "osteo-092",
+     "name": "Alveolar arch of the mandible"
+    },
+    {
+     "id": "osteo-093",
+     "name": "Dental alveoli of the mandible"
+    },
+    {
+     "id": "osteo-094",
+     "name": "Angle of the mandible"
+    },
+    {
+     "id": "osteo-095",
+     "name": "Branch of the lower jaw",
+     "note": "ramus of mandible"
+    },
+    {
+     "id": "osteo-096",
+     "name": "Chewing tuberosity of the lower jaw",
+     "note": "masseteric tuberosity"
+    },
+    {
+     "id": "osteo-097",
+     "name": "Pterygoid tuberosity of the mandible"
+    },
+    {
+     "id": "osteo-098",
+     "name": "Notch of the lower jaw"
+    },
+    {
+     "id": "osteo-099",
+     "name": "Condylar process of the mandible"
+    },
+    {
+     "id": "osteo-100",
+     "name": "Pterygoid fossa of mandible"
+    },
+    {
+     "id": "osteo-101",
+     "name": "Coronoid process of the mandible"
+    },
+    {
+     "id": "osteo-102",
+     "name": "Opening of the mandible"
+    },
+    {
+     "id": "osteo-103",
+     "name": "Body of the hyoid bone"
+    },
+    {
+     "id": "osteo-104",
+     "name": "Lesser horn of the hyoid bone"
+    },
+    {
+     "id": "osteo-105",
+     "name": "Greater horn of the hyoid bone"
+    },
+    {
+     "id": "osteo-106",
+     "name": "Ragged hole in the skull",
+     "note": "foramen lacerum"
+    },
+    {
+     "id": "osteo-107",
+     "name": "Jugular hole in the skull"
+    },
+    {
+     "id": "osteo-108",
+     "name": "Anterior cranial fossa"
+    },
+    {
+     "id": "osteo-109",
+     "name": "Finger impressions on the skull"
+    },
+    {
+     "id": "osteo-110",
+     "name": "Middle cranial fossa"
+    },
+    {
+     "id": "osteo-111",
+     "name": "Posterior cranial fossa"
+    },
+    {
+     "id": "osteo-112",
+     "name": "Skate on the skull"
+    },
+    {
+     "id": "osteo-113",
+     "name": "Groove of superior sagittal sinus"
+    },
+    {
+     "id": "osteo-114",
+     "name": "Groove of the transverse sinus"
+    },
+    {
+     "id": "osteo-115",
+     "name": "Groove of the sigmoid sinus"
+    },
+    {
+     "id": "osteo-116",
+     "name": "Joans"
+    },
+    {
+     "id": "osteo-117",
+     "name": "Solid sky"
+    },
+    {
+     "id": "osteo-118",
+     "name": "Incisive canal"
+    },
+    {
+     "id": "osteo-119",
+     "name": "Pterygopalatine fossa"
+    },
+    {
+     "id": "osteo-120",
+     "name": "Infratemporal fossa"
+    },
+    {
+     "id": "osteo-121",
+     "name": "Temporal fossa"
+    },
+    {
+     "id": "osteo-122",
+     "name": "Acromion"
+    },
+    {
+     "id": "osteo-123",
+     "name": "Articular cavity of the scapula"
+    },
+    {
+     "id": "osteo-124",
+     "name": "Supraarticular tubercle of the scapula"
+    },
+    {
+     "id": "osteo-125",
+     "name": "Subarticular tubercle of the scapula"
+    },
+    {
+     "id": "osteo-126",
+     "name": "Shoulder neck"
+    },
+    {
+     "id": "osteo-127",
+     "name": "Coracoid process of scapula"
+    },
+    {
+     "id": "osteo-128",
+     "name": "Anatomical neck of the humerus"
+    },
+    {
+     "id": "osteo-129",
+     "name": "Greater tubercle of the humerus"
+    },
+    {
+     "id": "osteo-130",
+     "name": "Lesser tubercle of the humerus"
+    },
+    {
+     "id": "osteo-131",
+     "name": "Intertubercular groove of the humerus"
+    },
+    {
+     "id": "osteo-132",
+     "name": "Surgical neck of the humerus"
+    },
+    {
+     "id": "osteo-133",
+     "name": "Deltoid tuberosity of the humerus"
+    },
+    {
+     "id": "osteo-134",
+     "name": "Groove of the radial nerve of the humerus"
+    },
+    {
+     "id": "osteo-135",
+     "name": "Lateral epicondyle of the humerus"
+    },
+    {
+     "id": "osteo-136",
+     "name": "Medial epicondyle of the humerus"
+    },
+    {
+     "id": "osteo-137",
+     "name": "Groove of the ulnar nerve of the humerus"
+    },
+    {
+     "id": "osteo-138",
+     "name": "Humerus block"
+    },
+    {
+     "id": "osteo-139",
+     "name": "Fossa of the olecranon of the humerus"
+    },
+    {
+     "id": "osteo-140",
+     "name": "Coronoid fossa of the humerus"
+    },
+    {
+     "id": "osteo-141",
+     "name": "Radius head"
+    },
+    {
+     "id": "osteo-142",
+     "name": "Articular circumference of the radius"
+    },
+    {
+     "id": "osteo-143",
+     "name": "Radius neck"
+    },
+    {
+     "id": "osteo-144",
+     "name": "Styloid process of radius"
+    },
+    {
+     "id": "osteo-145",
+     "name": "Olecranon of ulna"
+    },
+    {
+     "id": "osteo-146",
+     "name": "Coronoid process of the ulna"
+    },
+    {
+     "id": "osteo-147",
+     "name": "Tuberosity of the ulna"
+    },
+    {
+     "id": "osteo-148",
+     "name": "Ulnar head"
+    },
+    {
+     "id": "osteo-149",
+     "name": "Styloid process of ulna"
+    },
+    {
+     "id": "osteo-150",
+     "name": "Wrist bone: scaphoid"
+    },
+    {
+     "id": "osteo-151",
+     "name": "Wrist bone: lunate bone"
+    },
+    {
+     "id": "osteo-152",
+     "name": "Wrist bone: trihedral bone"
+    },
+    {
+     "id": "osteo-153",
+     "name": "Wrist bone: pisiform bone"
+    },
+    {
+     "id": "osteo-154",
+     "name": "Wrist bone: trapezius bone"
+    },
+    {
+     "id": "osteo-155",
+     "name": "Wrist bone: capitate"
+    },
+    {
+     "id": "osteo-156",
+     "name": "Wrist bone: hamate bone"
+    },
+    {
+     "id": "osteo-157",
+     "name": "Base, body and head of the metacarpal bone"
+    },
+    {
+     "id": "osteo-158",
+     "name": "Proximal, middle and distal phalanges of the fingers"
+    },
+    {
+     "id": "osteo-159",
+     "name": "Obturator foramen of the pelvic bone"
+    },
+    {
+     "id": "osteo-160",
+     "name": "Acetabular pelvis"
+    },
+    {
+     "id": "osteo-161",
+     "name": "Semilunar surface of the pelvic bone"
+    },
+    {
+     "id": "osteo-162",
+     "name": "Notch of the acetabulum of the pelvic bone"
+    },
+    {
+     "id": "osteo-163",
+     "name": "Iliac crest"
+    },
+    {
+     "id": "osteo-164",
+     "name": "Superior anterior iliac spine"
+    },
+    {
+     "id": "osteo-165",
+     "name": "Inferior anterior iliac spine"
+    },
+    {
+     "id": "osteo-166",
+     "name": "Superior posterior iliac spine"
+    },
+    {
+     "id": "osteo-167",
+     "name": "Posterior inferior iliac spine"
+    },
+    {
+     "id": "osteo-168",
+     "name": "Large ischial notch"
+    },
+    {
+     "id": "osteo-169",
+     "name": "Lesser ischial notch"
+    },
+    {
+     "id": "osteo-170",
+     "name": "Ischial tuberosity"
+    },
+    {
+     "id": "osteo-171",
+     "name": "Ischial spine"
+    },
+    {
+     "id": "osteo-172",
+     "name": "Pubic tubercle"
+    },
+    {
+     "id": "osteo-173",
+     "name": "Iliopubic eminence"
+    },
+    {
+     "id": "osteo-174",
+     "name": "Obturator sulcus"
+    },
+    {
+     "id": "osteo-175",
+     "name": "Femoral head"
+    },
+    {
+     "id": "osteo-176",
+     "name": "Femoral neck"
+    },
+    {
+     "id": "osteo-177",
+     "name": "Lesser trochanter of the femur"
+    },
+    {
+     "id": "osteo-178",
+     "name": "Greater trochanter of the femur"
+    },
+    {
+     "id": "osteo-179",
+     "name": "Intertrochanteric crest"
+    },
+    {
+     "id": "osteo-180",
+     "name": "Intertrochanteric line"
+    },
+    {
+     "id": "osteo-181",
+     "name": "Rough line of the femur"
+    },
+    {
+     "id": "osteo-182",
+     "name": "Medial condyle of the femur"
+    },
+    {
+     "id": "osteo-183",
+     "name": "Medial epicondyle of the femur"
+    },
+    {
+     "id": "osteo-184",
+     "name": "Lateral condyle of the femur"
+    },
+    {
+     "id": "osteo-185",
+     "name": "Lateral epicondyle of the femur"
+    },
+    {
+     "id": "osteo-186",
+     "name": "Patella"
+    },
+    {
+     "id": "osteo-187",
+     "name": "Medial tibial condyle"
+    },
+    {
+     "id": "osteo-188",
+     "name": "Lateral condyle of the tibia"
+    },
+    {
+     "id": "osteo-189",
+     "name": "Tibial tuberosity"
+    },
+    {
+     "id": "osteo-190",
+     "name": "Medial malleolus of the tibia"
+    },
+    {
+     "id": "osteo-191",
+     "name": "Lateral malleolus of the fibula"
+    },
+    {
+     "id": "osteo-192",
+     "name": "Calcaneal tubercle"
+    },
+    {
+     "id": "osteo-193",
+     "name": "Head of the talus"
+    },
+    {
+     "id": "osteo-194",
+     "name": "Talus support"
+    },
+    {
+     "id": "osteo-195",
+     "name": "Navicular bone of the tarsus"
+    },
+    {
+     "id": "osteo-196",
+     "name": "Cuboid"
+    },
+    {
+     "id": "osteo-197",
+     "name": "Medial cuneiform bone"
+    },
+    {
+     "id": "osteo-198",
+     "name": "Intermediate cuneiform bone"
+    },
+    {
+     "id": "osteo-199",
+     "name": "Lateral cuneiform bone"
+    },
+    {
+     "id": "osteo-200",
+     "name": "Base, body and head of the metatarsal"
+    },
+    {
+     "id": "osteo-201",
+     "name": "Proximal, middle and distal phalanges of the toes"
+    }
+   ]
+  }
+ ]
+}
