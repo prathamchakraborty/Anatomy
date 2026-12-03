@@ -1,0 +1,3251 @@
+{
+ "categories": [
+  {
+   "id": "osteology",
+   "name": "Osteology",
+   "icon": "🦴",
+   "items": [
+    {
+     "id": "ost-001",
+     "name": "Vertebral body"
+    },
+    {
+     "id": "ost-002",
+     "name": "Vertebral arch"
+    },
+    {
+     "id": "ost-003",
+     "name": "Superior vertebral notch"
+    },
+    {
+     "id": "ost-004",
+     "name": "Inferior vertebral notch"
+    },
+    {
+     "id": "ost-005",
+     "name": "Vertebral foramen"
+    },
+    {
+     "id": "ost-006",
+     "name": "Spinous process"
+    },
+    {
+     "id": "ost-007",
+     "name": "Transverse process"
+    },
+    {
+     "id": "ost-008",
+     "name": "Superior articular process"
+    },
+    {
+     "id": "ost-009",
+     "name": "Inferior articular process"
+    },
+    {
+     "id": "ost-010",
+     "name": "Greater splanchnic nerve"
+    },
+    {
+     "id": "ost-011",
+     "name": "External occipital protuberance"
+    },
+    {
+     "id": "ost-012",
+     "name": "Internal occipital protuberance"
+    },
+    {
+     "id": "ost-013",
+     "name": "Foramen magnum"
+    },
+    {
+     "id": "ost-014",
+     "name": "Pyramid (petrous part) of the temporal bone"
+    },
+    {
+     "id": "ost-015",
+     "name": "Mastoid process of the temporal bone"
+    },
+    {
+     "id": "ost-016",
+     "name": "Tegmen tympani of the temporal bone"
+    },
+    {
+     "id": "ost-017",
+     "name": "Trigeminal impression of the temporal bone"
+    },
+    {
+     "id": "ost-018",
+     "name": "Internal acoustic opening and internal acoustic meatus"
+    },
+    {
+     "id": "ost-019",
+     "name": "Zygomatic process of the temporal bone"
+    },
+    {
+     "id": "ost-020",
+     "name": "Mandibular fossa of the temporal bone"
+    },
+    {
+     "id": "ost-021",
+     "name": "Carotid canal of the temporal bone"
+    },
+    {
+     "id": "ost-022",
+     "name": "External opening of the carotid canal"
+    },
+    {
+     "id": "ost-023",
+     "name": "Internal opening of the carotid canal"
+    },
+    {
+     "id": "ost-024",
+     "name": "Musculotubular canal of the temporal bone"
+    },
+    {
+     "id": "ost-025",
+     "name": "Orbital plate of the ethmoid bone"
+    },
+    {
+     "id": "ost-026",
+     "name": "Superior orbital fissure"
+    },
+    {
+     "id": "ost-027",
+     "name": "Inferior orbital fissure"
+    },
+    {
+     "id": "ost-028",
+     "name": "Body of the maxilla"
+    },
+    {
+     "id": "ost-029",
+     "name": "Orbital surface of the maxilla"
+    },
+    {
+     "id": "ost-030",
+     "name": "Infraorbital groove of the maxilla"
+    },
+    {
+     "id": "ost-031",
+     "name": "Infraorbital foramen of the maxilla"
+    },
+    {
+     "id": "ost-032",
+     "name": "Tubercle of the maxilla"
+    },
+    {
+     "id": "ost-033",
+     "name": "Lacrimal groove of the maxilla"
+    },
+    {
+     "id": "ost-034",
+     "name": "Maxillary hiatus (entrance to the maxillary sinus)"
+    },
+    {
+     "id": "ost-035",
+     "name": "Frontal process of the maxilla"
+    },
+    {
+     "id": "ost-036",
+     "name": "Zygomatic process of the maxilla"
+    },
+    {
+     "id": "ost-037",
+     "name": "Palatine process of the maxilla"
+    },
+    {
+     "id": "ost-038",
+     "name": "Perpendicular plate of the palatine bone (on the skull)"
+    },
+    {
+     "id": "ost-039",
+     "name": "Horizontal plate of the palatine bone (on the skull)"
+    },
+    {
+     "id": "ost-040",
+     "name": "Body of the mandible"
+    },
+    {
+     "id": "ost-041",
+     "name": "Mental protuberance of the mandible"
+    },
+    {
+     "id": "ost-042",
+     "name": "Digastric fossa of the mandible"
+    },
+    {
+     "id": "ost-043",
+     "name": "Mylohyoid line of the mandible"
+    },
+    {
+     "id": "ost-044",
+     "name": "Alveolar arch of the mandible"
+    },
+    {
+     "id": "ost-045",
+     "name": "Dental alveoli of the mandible"
+    },
+    {
+     "id": "ost-046",
+     "name": "Angle of the mandible"
+    },
+    {
+     "id": "ost-047",
+     "name": "Ramus of the mandible"
+    },
+    {
+     "id": "ost-048",
+     "name": "Masseteric tuberosity of the mandible"
+    },
+    {
+     "id": "ost-049",
+     "name": "Pterygoid tuberosity of the mandible"
+    },
+    {
+     "id": "ost-050",
+     "name": "Mandibular notch"
+    },
+    {
+     "id": "ost-051",
+     "name": "Condylar process of the mandible"
+    },
+    {
+     "id": "ost-052",
+     "name": "Pterygoid fossa of the mandible"
+    },
+    {
+     "id": "ost-053",
+     "name": "Coronoid process of the mandible"
+    },
+    {
+     "id": "ost-054",
+     "name": "Mandibular foramen"
+    },
+    {
+     "id": "ost-055",
+     "name": "Body of the hyoid bone"
+    },
+    {
+     "id": "ost-056",
+     "name": "Lesser horn of the hyoid bone"
+    },
+    {
+     "id": "ost-057",
+     "name": "Greater horn of the hyoid bone"
+    },
+    {
+     "id": "ost-058",
+     "name": "Foramen lacerum in the skull"
+    },
+    {
+     "id": "ost-059",
+     "name": "Jugular foramen on the skull"
+    },
+    {
+     "id": "ost-060",
+     "name": "Anterior cranial fossa"
+    },
+    {
+     "id": "ost-061",
+     "name": "Digitate impressions on the skull"
+    },
+    {
+     "id": "ost-062",
+     "name": "Middle cranial fossa"
+    },
+    {
+     "id": "ost-063",
+     "name": "Posterior cranial fossa"
+    },
+    {
+     "id": "ost-064",
+     "name": "Clivus"
+    },
+    {
+     "id": "ost-065",
+     "name": "Groove for the superior sagittal sinus"
+    },
+    {
+     "id": "ost-066",
+     "name": "Groove for the transverse sinus"
+    },
+    {
+     "id": "ost-067",
+     "name": "Groove for the sigmoid sinus"
+    },
+    {
+     "id": "ost-068",
+     "name": "Choanae"
+    },
+    {
+     "id": "ost-069",
+     "name": "Hard palate"
+    },
+    {
+     "id": "ost-070",
+     "name": "Incisive canal"
+    },
+    {
+     "id": "ost-071",
+     "name": "Pterygopalatine fossa"
+    },
+    {
+     "id": "ost-072",
+     "name": "Infratemporal fossa"
+    },
+    {
+     "id": "ost-073",
+     "name": "Temporal fossa"
+    },
+    {
+     "id": "ost-074",
+     "name": "Acromion"
+    },
+    {
+     "id": "ost-075",
+     "name": "Glenoid cavity of the scapula"
+    },
+    {
+     "id": "ost-076",
+     "name": "Supraglenoid tubercle of the scapula"
+    },
+    {
+     "id": "ost-077",
+     "name": "Infraglenoid tubercle of the scapula"
+    },
+    {
+     "id": "ost-078",
+     "name": "Neck of the scapula"
+    },
+    {
+     "id": "ost-079",
+     "name": "Coracoid process of the scapula"
+    },
+    {
+     "id": "ost-080",
+     "name": "Anatomical neck of the humerus"
+    },
+    {
+     "id": "ost-081",
+     "name": "Greater tubercle of the humerus"
+    },
+    {
+     "id": "ost-082",
+     "name": "Lesser tubercle of the humerus"
+    },
+    {
+     "id": "ost-083",
+     "name": "Intertubercular groove of the humerus"
+    },
+    {
+     "id": "ost-084",
+     "name": "Surgical neck of the humerus"
+    },
+    {
+     "id": "ost-085",
+     "name": "Deltoid tuberosity of the humerus"
+    },
+    {
+     "id": "ost-086",
+     "name": "Groove for the radial nerve of the humerus"
+    },
+    {
+     "id": "ost-087",
+     "name": "Lateral epicondyle of the humerus"
+    },
+    {
+     "id": "ost-088",
+     "name": "Medial epicondyle of the humerus"
+    },
+    {
+     "id": "ost-089",
+     "name": "Groove for the ulnar nerve of the humerus"
+    },
+    {
+     "id": "ost-090",
+     "name": "Trochlea of humerus"
+    },
+    {
+     "id": "ost-091",
+     "name": "Olecranon fossa of the humerus"
+    },
+    {
+     "id": "ost-092",
+     "name": "Coronoid fossa of the humerus"
+    },
+    {
+     "id": "ost-093",
+     "name": "Head of the radius"
+    },
+    {
+     "id": "ost-094",
+     "name": "Articular circumference of the radius"
+    },
+    {
+     "id": "ost-095",
+     "name": "Neck of the radius"
+    },
+    {
+     "id": "ost-096",
+     "name": "Styloid process of the radius"
+    },
+    {
+     "id": "ost-097",
+     "name": "Olecranon process of the ulna"
+    },
+    {
+     "id": "ost-098",
+     "name": "Coronoid process of the ulna"
+    },
+    {
+     "id": "ost-099",
+     "name": "Tuberosity of the ulna"
+    },
+    {
+     "id": "ost-100",
+     "name": "Head of the ulna"
+    },
+    {
+     "id": "ost-101",
+     "name": "Styloid process of the ulna"
+    },
+    {
+     "id": "ost-102",
+     "name": "Scaphoid bone (wrist)"
+    },
+    {
+     "id": "ost-103",
+     "name": "Lunate bone (wrist)"
+    },
+    {
+     "id": "ost-104",
+     "name": "Triquetrum bone (wrist)"
+    },
+    {
+     "id": "ost-105",
+     "name": "Trapezium bone (wrist)"
+    },
+    {
+     "id": "ost-106",
+     "name": "Pisiform bone (wrist)"
+    },
+    {
+     "id": "ost-107",
+     "name": "Trapezoid bone (wrist)"
+    },
+    {
+     "id": "ost-108",
+     "name": "Capitate bone (wrist)"
+    },
+    {
+     "id": "ost-109",
+     "name": "Hamate bone (wrist)"
+    },
+    {
+     "id": "ost-110",
+     "name": "Base, body and head of the metacarpal bone"
+    },
+    {
+     "id": "ost-111",
+     "name": "Proximal, middle and distal phalanges of the fingers"
+    },
+    {
+     "id": "ost-112",
+     "name": "Obturator foramen of the pelvic bone"
+    },
+    {
+     "id": "ost-113",
+     "name": "The acetabulum of the pelvic bone"
+    },
+    {
+     "id": "ost-114",
+     "name": "Lunate surface of the pelvic bone"
+    },
+    {
+     "id": "ost-115",
+     "name": "Acetabular notch of the pelvic bone"
+    },
+    {
+     "id": "ost-116",
+     "name": "Iliac crest"
+    },
+    {
+     "id": "ost-117",
+     "name": "Anterior superior iliac spine"
+    },
+    {
+     "id": "ost-118",
+     "name": "Anterior inferior iliac spine"
+    },
+    {
+     "id": "ost-119",
+     "name": "Posterior superior iliac spine"
+    },
+    {
+     "id": "ost-120",
+     "name": "Posterior inferior iliac spine"
+    },
+    {
+     "id": "ost-121",
+     "name": "Greater sciatic notch"
+    },
+    {
+     "id": "ost-122",
+     "name": "Lesser sciatic notch"
+    },
+    {
+     "id": "ost-123",
+     "name": "Ischial tuberosity"
+    },
+    {
+     "id": "ost-124",
+     "name": "Ischial spine"
+    },
+    {
+     "id": "ost-125",
+     "name": "Pubic tubercle"
+    },
+    {
+     "id": "ost-126",
+     "name": "Iliopubic eminence"
+    },
+    {
+     "id": "ost-127",
+     "name": "Obturator groove"
+    },
+    {
+     "id": "ost-128",
+     "name": "Head of the femur"
+    },
+    {
+     "id": "ost-129",
+     "name": "Femoral neck"
+    },
+    {
+     "id": "ost-130",
+     "name": "Lesser trochanter of the femur"
+    },
+    {
+     "id": "ost-131",
+     "name": "Greater trochanter of the femur"
+    },
+    {
+     "id": "ost-132",
+     "name": "Intertrochanteric crest"
+    },
+    {
+     "id": "ost-133",
+     "name": "Intertrochanteric line"
+    },
+    {
+     "id": "ost-134",
+     "name": "Linea aspera of the femur"
+    },
+    {
+     "id": "ost-135",
+     "name": "Medial condyle of the femur"
+    },
+    {
+     "id": "ost-136",
+     "name": "Medial epicondyle of the femur"
+    },
+    {
+     "id": "ost-137",
+     "name": "Lateral condyle of the femur"
+    },
+    {
+     "id": "ost-138",
+     "name": "Lateral epicondyle of the femur"
+    },
+    {
+     "id": "ost-139",
+     "name": "Patella"
+    },
+    {
+     "id": "ost-140",
+     "name": "Medial condyle of the tibia"
+    },
+    {
+     "id": "ost-141",
+     "name": "Lateral condyle of the tibia"
+    },
+    {
+     "id": "ost-142",
+     "name": "Tibial tuberosity"
+    },
+    {
+     "id": "ost-143",
+     "name": "Medial malleolus of the tibia"
+    },
+    {
+     "id": "ost-144",
+     "name": "Lateral malleolus of the fibula"
+    },
+    {
+     "id": "ost-145",
+     "name": "Calcaneal tuberosity"
+    },
+    {
+     "id": "ost-146",
+     "name": "Head of the talus"
+    },
+    {
+     "id": "ost-147",
+     "name": "Sustentaculum tali"
+    },
+    {
+     "id": "ost-148",
+     "name": "Navicular tarsal bone"
+    },
+    {
+     "id": "ost-149",
+     "name": "Cuboid tarsal bone"
+    },
+    {
+     "id": "ost-150",
+     "name": "Medial cuneiform bone"
+    },
+    {
+     "id": "ost-151",
+     "name": "Intermediate cuneiform bone"
+    },
+    {
+     "id": "ost-152",
+     "name": "Lateral cuneiform bone"
+    },
+    {
+     "id": "ost-153",
+     "name": "Base, body and head of the metatarsal bone"
+    },
+    {
+     "id": "ost-154",
+     "name": "Proximal, middle and distal phalanges of the toes"
+    }
+   ]
+  },
+  {
+   "id": "arthrology",
+   "name": "Arthrology",
+   "icon": "🔗",
+   "items": [
+    {
+     "id": "arh-001",
+     "name": "Coronal suture (of the skull)"
+    },
+    {
+     "id": "arh-002",
+     "name": "Sagittal suture (of the skull)"
+    },
+    {
+     "id": "arh-003",
+     "name": "Lambdoid suture (of the skull)"
+    },
+    {
+     "id": "arh-004",
+     "name": "Intervertebral disc"
+    },
+    {
+     "id": "arh-005",
+     "name": "Anulus fibrosus (intervertebral disc)"
+    },
+    {
+     "id": "arh-006",
+     "name": "Nucleus pulposus (intervertebral disc)"
+    },
+    {
+     "id": "arh-007",
+     "name": "Anterior longitudinal ligament (of the spine)"
+    },
+    {
+     "id": "arh-008",
+     "name": "Posterior longitudinal ligament (of the spine)"
+    },
+    {
+     "id": "arh-009",
+     "name": "Interspinous ligament"
+    },
+    {
+     "id": "arh-010",
+     "name": "Ligamentum flavum (of the spine)"
+    },
+    {
+     "id": "arh-011",
+     "name": "Supraspinous ligament (of the spine)"
+    },
+    {
+     "id": "arh-012",
+     "name": "Joint of the head of the rib"
+    },
+    {
+     "id": "arh-013",
+     "name": "Costotransverse joint"
+    },
+    {
+     "id": "arh-014",
+     "name": "Sternoclavicular joint"
+    },
+    {
+     "id": "arh-015",
+     "name": "Acromioclavicular joint"
+    },
+    {
+     "id": "arh-016",
+     "name": "Interclavicular ligament"
+    },
+    {
+     "id": "arh-017",
+     "name": "Coracoacromial ligament"
+    },
+    {
+     "id": "arh-018",
+     "name": "Joint capsule of the shoulder joint"
+    },
+    {
+     "id": "arh-019",
+     "name": "Glenoid labrum"
+    },
+    {
+     "id": "arh-020",
+     "name": "Coracohumeral ligament"
+    },
+    {
+     "id": "arh-021",
+     "name": "Ulnar collateral ligament"
+    },
+    {
+     "id": "arh-022",
+     "name": "Radial collateral ligament"
+    },
+    {
+     "id": "arh-023",
+     "name": "Annular ligament of the radius"
+    },
+    {
+     "id": "arh-024",
+     "name": "Interosseous membrane of the forearm"
+    },
+    {
+     "id": "arh-025",
+     "name": "Wrist joint"
+    },
+    {
+     "id": "arh-026",
+     "name": "Midcarpal joint"
+    },
+    {
+     "id": "arh-027",
+     "name": "Radial collateral ligament of the wrist"
+    },
+    {
+     "id": "arh-028",
+     "name": "Ulnar collateral ligament of the wrist"
+    },
+    {
+     "id": "arh-029",
+     "name": "Carpal canal"
+    },
+    {
+     "id": "arh-030",
+     "name": "Obturator membrane"
+    },
+    {
+     "id": "arh-031",
+     "name": "Obturator canal"
+    },
+    {
+     "id": "arh-032",
+     "name": "Sacrotuberous ligament"
+    },
+    {
+     "id": "arh-033",
+     "name": "Sacrospinous ligament"
+    },
+    {
+     "id": "arh-034",
+     "name": "Greater sciatic foramen"
+    },
+    {
+     "id": "arh-035",
+     "name": "Lesser sciatic foramen"
+    },
+    {
+     "id": "arh-036",
+     "name": "Pubic symphysis"
+    },
+    {
+     "id": "arh-037",
+     "name": "Superior pubic ligament"
+    },
+    {
+     "id": "arh-038",
+     "name": "Acetabular labrum of the hip joint"
+    },
+    {
+     "id": "arh-039",
+     "name": "Iliofemoral ligament"
+    },
+    {
+     "id": "arh-040",
+     "name": "Ligament of the head of the femur"
+    },
+    {
+     "id": "arh-041",
+     "name": "Fibular collateral ligament (of the knee joint)"
+    },
+    {
+     "id": "arh-042",
+     "name": "Tibial collateral ligament (of the knee joint)"
+    },
+    {
+     "id": "arh-043",
+     "name": "Patellar ligament"
+    },
+    {
+     "id": "arh-044",
+     "name": "Transverse ligament of the knee"
+    },
+    {
+     "id": "arh-045",
+     "name": "Lateral meniscus of the knee joint"
+    },
+    {
+     "id": "arh-046",
+     "name": "Medial meniscus of the knee joint"
+    },
+    {
+     "id": "arh-047",
+     "name": "Anterior cruciate ligament of the knee"
+    },
+    {
+     "id": "arh-048",
+     "name": "Posterior cruciate ligament of the knee"
+    },
+    {
+     "id": "arh-049",
+     "name": "Interosseous membrane of the leg"
+    },
+    {
+     "id": "arh-050",
+     "name": "Tibiofibular anterior/posterior ligament"
+    },
+    {
+     "id": "arh-051",
+     "name": "Medial ligament of the ankle joint"
+    },
+    {
+     "id": "arh-052",
+     "name": "Lateral ligament of the ankle joint"
+    },
+    {
+     "id": "arh-053",
+     "name": "Transverse tarsal joint (Chopart's joint)"
+    },
+    {
+     "id": "arh-054",
+     "name": "Bifurcate ligament of foot"
+    },
+    {
+     "id": "arh-055",
+     "name": "Tarsometatarsal joints (Lisfranc's joint)"
+    },
+    {
+     "id": "arh-056",
+     "name": "Long plantar ligament"
+    }
+   ]
+  },
+  {
+   "id": "myology",
+   "name": "Myology",
+   "icon": "💪",
+   "items": [
+    {
+     "id": "mys-001",
+     "name": "Trapezius muscle"
+    },
+    {
+     "id": "mys-002",
+     "name": "Latissimus dorsi"
+    },
+    {
+     "id": "mys-003",
+     "name": "Rhomboid muscle"
+    },
+    {
+     "id": "mys-004",
+     "name": "Levator scapulae muscle"
+    },
+    {
+     "id": "mys-005",
+     "name": "The erector spinae muscle"
+    },
+    {
+     "id": "mys-006",
+     "name": "Pectoralis major muscle"
+    },
+    {
+     "id": "mys-007",
+     "name": "Pectoralis minor muscle"
+    },
+    {
+     "id": "mys-008",
+     "name": "Serratus anterior muscle"
+    },
+    {
+     "id": "mys-009",
+     "name": "External/internal intercostal muscles"
+    },
+    {
+     "id": "mys-010",
+     "name": "Lumbar part of the diaphragm"
+    },
+    {
+     "id": "mys-011",
+     "name": "Costal part of the diaphragm"
+    },
+    {
+     "id": "mys-012",
+     "name": "Sternal part of the diaphragm"
+    },
+    {
+     "id": "mys-013",
+     "name": "Aortic hiatus of the diaphragm"
+    },
+    {
+     "id": "mys-014",
+     "name": "Esophageal hiatus of the diaphragm"
+    },
+    {
+     "id": "mys-015",
+     "name": "Foramen for the inferior vena cava"
+    },
+    {
+     "id": "mys-016",
+     "name": "Anterior plate of the rectus sheath"
+    },
+    {
+     "id": "mys-017",
+     "name": "Rectus abdominis muscle"
+    },
+    {
+     "id": "mys-018",
+     "name": "Inguinal ligament"
+    },
+    {
+     "id": "mys-019",
+     "name": "Superficial ring of the inguinal canal"
+    },
+    {
+     "id": "mys-020",
+     "name": "External oblique muscle of the abdomen"
+    },
+    {
+     "id": "mys-021",
+     "name": "Internal oblique muscle of the abdomen"
+    },
+    {
+     "id": "mys-022",
+     "name": "Transverse abdominis muscle"
+    },
+    {
+     "id": "mys-023",
+     "name": "Sternocleidomastoid muscle"
+    },
+    {
+     "id": "mys-024",
+     "name": "Submandibular triangle"
+    },
+    {
+     "id": "mys-025",
+     "name": "Mylohyoid muscle"
+    },
+    {
+     "id": "mys-026",
+     "name": "Stylohyoid muscle"
+    },
+    {
+     "id": "mys-027",
+     "name": "Digastric muscle"
+    },
+    {
+     "id": "mys-028",
+     "name": "Sternohyoid muscle"
+    },
+    {
+     "id": "mys-029",
+     "name": "Sternothyroid muscle"
+    },
+    {
+     "id": "mys-030",
+     "name": "Thyrohyoid muscle"
+    },
+    {
+     "id": "mys-031",
+     "name": "Omohyoid muscle"
+    },
+    {
+     "id": "mys-032",
+     "name": "Carotid triangle"
+    },
+    {
+     "id": "mys-033",
+     "name": "Omotracheal triangle"
+    },
+    {
+     "id": "mys-034",
+     "name": "Anterior scalene muscle"
+    },
+    {
+     "id": "mys-035",
+     "name": "Middle scalene muscle"
+    },
+    {
+     "id": "mys-036",
+     "name": "Posterior scalene muscle"
+    },
+    {
+     "id": "mys-037",
+     "name": "Frontal belly of the occipitofrontalis muscle"
+    },
+    {
+     "id": "mys-038",
+     "name": "Epicranial aponeurosis (galea aponeurotica)"
+    },
+    {
+     "id": "mys-039",
+     "name": "Orbicularis oculi muscle"
+    },
+    {
+     "id": "mys-040",
+     "name": "Zygomaticus major muscle"
+    },
+    {
+     "id": "mys-041",
+     "name": "Levator labii superioris muscle"
+    },
+    {
+     "id": "mys-042",
+     "name": "Buccinator muscle"
+    },
+    {
+     "id": "mys-043",
+     "name": "Temporalis muscle"
+    },
+    {
+     "id": "mys-044",
+     "name": "Masseter muscle"
+    },
+    {
+     "id": "mys-045",
+     "name": "Lateral pterygoid muscle"
+    },
+    {
+     "id": "mys-046",
+     "name": "Medial pterygoid muscle"
+    },
+    {
+     "id": "mys-047",
+     "name": "Deltoid muscle"
+    },
+    {
+     "id": "mys-048",
+     "name": "Supraspinatus muscle"
+    },
+    {
+     "id": "mys-049",
+     "name": "Infraspinatus muscle"
+    },
+    {
+     "id": "mys-050",
+     "name": "Subscapularis muscle"
+    },
+    {
+     "id": "mys-051",
+     "name": "Teres minor muscle"
+    },
+    {
+     "id": "mys-052",
+     "name": "Teres major muscle"
+    },
+    {
+     "id": "mys-053",
+     "name": "Long head of the biceps brachii"
+    },
+    {
+     "id": "mys-054",
+     "name": "Coracobrachialis muscle"
+    },
+    {
+     "id": "mys-055",
+     "name": "Short head of the biceps brachii muscle"
+    },
+    {
+     "id": "mys-056",
+     "name": "Axillary cavity"
+    },
+    {
+     "id": "mys-057",
+     "name": "Triangular space"
+    },
+    {
+     "id": "mys-058",
+     "name": "Quadrangular space"
+    },
+    {
+     "id": "mys-059",
+     "name": "Brachiomuscular canal (of the radial nerve)"
+    },
+    {
+     "id": "mys-060",
+     "name": "Cubital fossa"
+    },
+    {
+     "id": "mys-061",
+     "name": "Anconeus muscle"
+    },
+    {
+     "id": "mys-062",
+     "name": "Flexor carpi radialis"
+    },
+    {
+     "id": "mys-063",
+     "name": "Pronator teres"
+    },
+    {
+     "id": "mys-064",
+     "name": "Flexor carpi ulnaris"
+    },
+    {
+     "id": "mys-065",
+     "name": "Flexor digitorum superficialis (of the hand)"
+    },
+    {
+     "id": "mys-066",
+     "name": "Flexor digitorum profundus (of the hand)"
+    },
+    {
+     "id": "mys-067",
+     "name": "Flexor pollicis longus"
+    },
+    {
+     "id": "mys-068",
+     "name": "Pronator quadratus"
+    },
+    {
+     "id": "mys-069",
+     "name": "Flexor retinaculum"
+    },
+    {
+     "id": "mys-070",
+     "name": "Extensor carpi radialis longus"
+    },
+    {
+     "id": "mys-071",
+     "name": "Extensor carpi radialis brevis"
+    },
+    {
+     "id": "mys-072",
+     "name": "Extensor digitorum (of the hand)"
+    },
+    {
+     "id": "mys-073",
+     "name": "Extensor carpi ulnaris"
+    },
+    {
+     "id": "mys-074",
+     "name": "Supinator"
+    },
+    {
+     "id": "mys-075",
+     "name": "Abductor pollicis longus (of the hand)"
+    },
+    {
+     "id": "mys-076",
+     "name": "Extensor pollicis brevis (of the hand)"
+    },
+    {
+     "id": "mys-077",
+     "name": "Extensor pollicis longus (of the hand)"
+    },
+    {
+     "id": "mys-078",
+     "name": "Abductor pollicis brevis (of the hand)"
+    },
+    {
+     "id": "mys-079",
+     "name": "Flexor pollicis brevis (of the hand)"
+    },
+    {
+     "id": "mys-080",
+     "name": "Adductor pollicis muscle (of the hand)"
+    },
+    {
+     "id": "mys-081",
+     "name": "Flexor digiti minimi brevis (of the hand)"
+    },
+    {
+     "id": "mys-082",
+     "name": "Opponens digiti minimi muscle (of the hand)"
+    },
+    {
+     "id": "mys-083",
+     "name": "Lumbrical muscles"
+    },
+    {
+     "id": "mys-084",
+     "name": "Interosseous muscles"
+    },
+    {
+     "id": "mys-085",
+     "name": "Extensor retinaculum"
+    },
+    {
+     "id": "mys-086",
+     "name": "Iliopsoas muscle"
+    },
+    {
+     "id": "mys-087",
+     "name": "Muscular lacuna (on the thigh)"
+    },
+    {
+     "id": "mys-088",
+     "name": "Vascular lacuna (on the thigh)"
+    },
+    {
+     "id": "mys-089",
+     "name": "Femoral canal"
+    },
+    {
+     "id": "mys-090",
+     "name": "Tensor fasciae latae muscle"
+    },
+    {
+     "id": "mys-091",
+     "name": "Gluteus maximus muscle"
+    },
+    {
+     "id": "mys-092",
+     "name": "Gluteus medius muscle"
+    },
+    {
+     "id": "mys-093",
+     "name": "Gluteus minimus"
+    },
+    {
+     "id": "mys-094",
+     "name": "Piriformis muscle"
+    },
+    {
+     "id": "mys-095",
+     "name": "Suprapiriform foramen"
+    },
+    {
+     "id": "mys-096",
+     "name": "Infrapiriform foramen"
+    },
+    {
+     "id": "mys-097",
+     "name": "Sartorius muscle"
+    },
+    {
+     "id": "mys-098",
+     "name": "Rectus femoris muscle (quadriceps)"
+    },
+    {
+     "id": "mys-099",
+     "name": "Adductor longus muscle"
+    },
+    {
+     "id": "mys-100",
+     "name": "Gracilis muscle"
+    },
+    {
+     "id": "mys-101",
+     "name": "Adductor magnus muscle"
+    },
+    {
+     "id": "mys-102",
+     "name": "Pectineus muscle"
+    },
+    {
+     "id": "mys-103",
+     "name": "Fascia lata of the thigh"
+    },
+    {
+     "id": "mys-104",
+     "name": "Iliotibial tract"
+    },
+    {
+     "id": "mys-105",
+     "name": "Adductor canal"
+    },
+    {
+     "id": "mys-106",
+     "name": "Saphenous hiatus"
+    },
+    {
+     "id": "mys-107",
+     "name": "Biceps femoris"
+    },
+    {
+     "id": "mys-108",
+     "name": "Semitendinosus muscle"
+    },
+    {
+     "id": "mys-109",
+     "name": "Semimembranosus muscle"
+    },
+    {
+     "id": "mys-110",
+     "name": "Tibialis anterior muscle"
+    },
+    {
+     "id": "mys-111",
+     "name": "Extensor digitorum longus muscle (foot)"
+    },
+    {
+     "id": "mys-112",
+     "name": "Extensor hallucis longus muscle (of the foot)"
+    },
+    {
+     "id": "mys-113",
+     "name": "Peroneus longus muscle"
+    },
+    {
+     "id": "mys-114",
+     "name": "Peroneus brevis muscle"
+    },
+    {
+     "id": "mys-115",
+     "name": "Triceps surae"
+    },
+    {
+     "id": "mys-116",
+     "name": "Gastrocnemius muscle"
+    },
+    {
+     "id": "mys-117",
+     "name": "Soleus muscle"
+    },
+    {
+     "id": "mys-118",
+     "name": "Flexor digitorum longus muscle (foot)"
+    },
+    {
+     "id": "mys-119",
+     "name": "Flexor hallucis longus (of the foot)"
+    },
+    {
+     "id": "mys-120",
+     "name": "Superior extensor retinaculum (foot)"
+    },
+    {
+     "id": "mys-121",
+     "name": "Inferior extensor retinaculum (foot)"
+    },
+    {
+     "id": "mys-122",
+     "name": "Flexor retinaculum (foot)"
+    },
+    {
+     "id": "mys-123",
+     "name": "Superior retinaculum of the peroneal tendons"
+    },
+    {
+     "id": "mys-124",
+     "name": "Inferior retinaculum of the peroneal tendons"
+    },
+    {
+     "id": "mys-125",
+     "name": "Extensor digitorum brevis (foot)"
+    },
+    {
+     "id": "mys-126",
+     "name": "Extensor hallucis brevis (of the foot)"
+    },
+    {
+     "id": "mys-127",
+     "name": "Flexor digitorum brevis (of the foot)"
+    },
+    {
+     "id": "mys-128",
+     "name": "Plantar aponeurosis"
+    }
+   ]
+  },
+  {
+   "id": "digestive",
+   "name": "Digestive system",
+   "icon": "🍽️",
+   "items": [
+    {
+     "id": "dgs-001",
+     "name": "Sublingual salivary gland"
+    },
+    {
+     "id": "dgs-002",
+     "name": "Submandibular salivary gland"
+    },
+    {
+     "id": "dgs-003",
+     "name": "Parotid salivary gland"
+    },
+    {
+     "id": "dgs-004",
+     "name": "Parotid duct"
+    },
+    {
+     "id": "dgs-005",
+     "name": "Crown of the tooth"
+    },
+    {
+     "id": "dgs-006",
+     "name": "Neck of the tooth"
+    },
+    {
+     "id": "dgs-007",
+     "name": "Root of the tooth"
+    },
+    {
+     "id": "dgs-008",
+     "name": "Incisors"
+    },
+    {
+     "id": "dgs-009",
+     "name": "Canines"
+    },
+    {
+     "id": "dgs-010",
+     "name": "Premolars"
+    },
+    {
+     "id": "dgs-011",
+     "name": "Molars"
+    },
+    {
+     "id": "dgs-012",
+     "name": "Wisdom tooth"
+    },
+    {
+     "id": "dgs-013",
+     "name": "Body of the tongue"
+    },
+    {
+     "id": "dgs-014",
+     "name": "Root of the tongue"
+    },
+    {
+     "id": "dgs-015",
+     "name": "Dorsum of the tongue"
+    },
+    {
+     "id": "dgs-016",
+     "name": "Fungiform papillae of the tongue"
+    },
+    {
+     "id": "dgs-017",
+     "name": "Vallate papillae of the tongue"
+    },
+    {
+     "id": "dgs-018",
+     "name": "Foliate papillae of the tongue"
+    },
+    {
+     "id": "dgs-019",
+     "name": "Foramen cecum of the tongue"
+    },
+    {
+     "id": "dgs-020",
+     "name": "Lingual tonsil"
+    },
+    {
+     "id": "dgs-021",
+     "name": "Soft palate"
+    },
+    {
+     "id": "dgs-022",
+     "name": "Palatoglossus arch"
+    },
+    {
+     "id": "dgs-023",
+     "name": "Palatopharyngeal arch"
+    },
+    {
+     "id": "dgs-024",
+     "name": "Torus tubarius"
+    },
+    {
+     "id": "dgs-025",
+     "name": "Fornix of the pharynx"
+    },
+    {
+     "id": "dgs-026",
+     "name": "Pharyngeal tonsil"
+    },
+    {
+     "id": "dgs-027",
+     "name": "Pharyngeal opening of the auditory tube"
+    },
+    {
+     "id": "dgs-028",
+     "name": "Superior pharyngeal constrictor"
+    },
+    {
+     "id": "dgs-029",
+     "name": "Middle pharyngeal constrictor"
+    },
+    {
+     "id": "dgs-030",
+     "name": "Inferior pharyngeal constrictor"
+    },
+    {
+     "id": "dgs-031",
+     "name": "Stylopharyngeus muscle"
+    },
+    {
+     "id": "dgs-032",
+     "name": "Cervical part of the esophagus"
+    },
+    {
+     "id": "dgs-033",
+     "name": "Thoracic part of the esophagus"
+    },
+    {
+     "id": "dgs-034",
+     "name": "Abdominal part of the esophagus"
+    },
+    {
+     "id": "dgs-035",
+     "name": "Anterior wall of the stomach"
+    },
+    {
+     "id": "dgs-036",
+     "name": "Posterior wall of the stomach"
+    },
+    {
+     "id": "dgs-037",
+     "name": "Greater curvature of the stomach"
+    },
+    {
+     "id": "dgs-038",
+     "name": "Lesser curvature of the stomach"
+    },
+    {
+     "id": "dgs-039",
+     "name": "Cardiac part of the stomach"
+    },
+    {
+     "id": "dgs-040",
+     "name": "Fundus of the stomach"
+    },
+    {
+     "id": "dgs-041",
+     "name": "Body of the stomach"
+    },
+    {
+     "id": "dgs-042",
+     "name": "Pyloric part of the stomach"
+    },
+    {
+     "id": "dgs-043",
+     "name": "Pyloric sphincter"
+    },
+    {
+     "id": "dgs-044",
+     "name": "Circular folds of the small intestine"
+    },
+    {
+     "id": "dgs-045",
+     "name": "Superior part of the duodenum"
+    },
+    {
+     "id": "dgs-046",
+     "name": "Descending part of the duodenum"
+    },
+    {
+     "id": "dgs-047",
+     "name": "Duodenojejunal flexure"
+    },
+    {
+     "id": "dgs-048",
+     "name": "Major duodenal papilla"
+    },
+    {
+     "id": "dgs-049",
+     "name": "Minor duodenal papilla"
+    },
+    {
+     "id": "dgs-050",
+     "name": "Jejunum"
+    },
+    {
+     "id": "dgs-051",
+     "name": "Ileum"
+    },
+    {
+     "id": "dgs-052",
+     "name": "Caecum"
+    },
+    {
+     "id": "dgs-053",
+     "name": "Ileocaecal orifice"
+    },
+    {
+     "id": "dgs-054",
+     "name": "Appendix"
+    },
+    {
+     "id": "dgs-055",
+     "name": "Ascending colon"
+    },
+    {
+     "id": "dgs-056",
+     "name": "Right colic flexure"
+    },
+    {
+     "id": "dgs-057",
+     "name": "Transverse colon"
+    },
+    {
+     "id": "dgs-058",
+     "name": "Left colic flexure"
+    },
+    {
+     "id": "dgs-059",
+     "name": "Descending colon"
+    },
+    {
+     "id": "dgs-060",
+     "name": "Sigmoid colon"
+    },
+    {
+     "id": "dgs-061",
+     "name": "Haustrae"
+    },
+    {
+     "id": "dgs-062",
+     "name": "Omental processes"
+    },
+    {
+     "id": "dgs-063",
+     "name": "Taenia mesocolica"
+    },
+    {
+     "id": "dgs-064",
+     "name": "Taenia omentalis"
+    },
+    {
+     "id": "dgs-065",
+     "name": "Taenia libera"
+    },
+    {
+     "id": "dgs-066",
+     "name": "Semilunar folds of the colon"
+    },
+    {
+     "id": "dgs-067",
+     "name": "Rectum"
+    },
+    {
+     "id": "dgs-068",
+     "name": "Diaphragmatic surface of the liver"
+    },
+    {
+     "id": "dgs-069",
+     "name": "Visceral surface of the liver"
+    },
+    {
+     "id": "dgs-070",
+     "name": "Gallbladder fossa"
+    },
+    {
+     "id": "dgs-071",
+     "name": "Porta hepatis"
+    },
+    {
+     "id": "dgs-072",
+     "name": "Gastric impression (on the liver)"
+    },
+    {
+     "id": "dgs-073",
+     "name": "Renal impression (on the liver)"
+    },
+    {
+     "id": "dgs-074",
+     "name": "Right lobe of the liver"
+    },
+    {
+     "id": "dgs-075",
+     "name": "Left lobe of the liver"
+    },
+    {
+     "id": "dgs-076",
+     "name": "Quadrate lobe of the liver"
+    },
+    {
+     "id": "dgs-077",
+     "name": "Caudate lobe of the liver"
+    },
+    {
+     "id": "dgs-078",
+     "name": "Groove for the inferior vena cava (of the liver)"
+    },
+    {
+     "id": "dgs-079",
+     "name": "Fissure for the round ligament (of the liver)"
+    },
+    {
+     "id": "dgs-080",
+     "name": "Round ligament of the liver"
+    },
+    {
+     "id": "dgs-081",
+     "name": "Common hepatic duct"
+    },
+    {
+     "id": "dgs-082",
+     "name": "Right hepatic duct"
+    },
+    {
+     "id": "dgs-083",
+     "name": "Left hepatic duct"
+    },
+    {
+     "id": "dgs-084",
+     "name": "Fundus of the gallbladder"
+    },
+    {
+     "id": "dgs-085",
+     "name": "Body of the gallbladder"
+    },
+    {
+     "id": "dgs-086",
+     "name": "Neck of the gallbladder"
+    },
+    {
+     "id": "dgs-087",
+     "name": "Cystic duct"
+    },
+    {
+     "id": "dgs-088",
+     "name": "Common bile duct"
+    },
+    {
+     "id": "dgs-089",
+     "name": "Head of the pancreas"
+    },
+    {
+     "id": "dgs-090",
+     "name": "Body of the pancreas"
+    },
+    {
+     "id": "dgs-091",
+     "name": "Tail of the pancreas"
+    },
+    {
+     "id": "dgs-092",
+     "name": "Mesentery of the small intestine"
+    },
+    {
+     "id": "dgs-093",
+     "name": "Sigmoid mesocolon"
+    },
+    {
+     "id": "dgs-094",
+     "name": "Greater omentum"
+    },
+    {
+     "id": "dgs-095",
+     "name": "Lesser omentum"
+    },
+    {
+     "id": "dgs-096",
+     "name": "Omental foramen"
+    },
+    {
+     "id": "dgs-097",
+     "name": "Mesentery of the appendix"
+    },
+    {
+     "id": "dgs-098",
+     "name": "Hepatic bursa"
+    },
+    {
+     "id": "dgs-099",
+     "name": "Pregastric bursa"
+    },
+    {
+     "id": "dgs-100",
+     "name": "Omental bursa"
+    },
+    {
+     "id": "dgs-101",
+     "name": "Right mesenteric sinus (peritoneum)"
+    },
+    {
+     "id": "dgs-102",
+     "name": "Left mesenteric sinus (peritoneum)"
+    },
+    {
+     "id": "dgs-103",
+     "name": "Right lateral canal (paracolic gutter)"
+    },
+    {
+     "id": "dgs-104",
+     "name": "Left lateral canal (paracolic gutter)"
+    },
+    {
+     "id": "dgs-105",
+     "name": "Superior ileocecal recess"
+    },
+    {
+     "id": "dgs-106",
+     "name": "Rectouterine pouch"
+    },
+    {
+     "id": "dgs-107",
+     "name": "Vesicouterine pouch"
+    },
+    {
+     "id": "dgs-108",
+     "name": "Rectovesical pouch"
+    }
+   ]
+  },
+  {
+   "id": "respiratory",
+   "name": "Respiratory system",
+   "icon": "🫁",
+   "items": [
+    {
+     "id": "rsp-001",
+     "name": "Nasal septum"
+    },
+    {
+     "id": "rsp-002",
+     "name": "Superior nasal concha"
+    },
+    {
+     "id": "rsp-003",
+     "name": "Middle nasal concha"
+    },
+    {
+     "id": "rsp-004",
+     "name": "Inferior nasal concha"
+    },
+    {
+     "id": "rsp-005",
+     "name": "Superior nasal meatus"
+    },
+    {
+     "id": "rsp-006",
+     "name": "Middle nasal meatus"
+    },
+    {
+     "id": "rsp-007",
+     "name": "Inferior nasal meatus"
+    },
+    {
+     "id": "rsp-008",
+     "name": "Choanae"
+    },
+    {
+     "id": "rsp-009",
+     "name": "Larynx (on a cadaver)"
+    },
+    {
+     "id": "rsp-010",
+     "name": "Laryngeal prominence"
+    },
+    {
+     "id": "rsp-011",
+     "name": "Thyroid cartilage of the larynx"
+    },
+    {
+     "id": "rsp-012",
+     "name": "Superior horn of the thyroid cartilage"
+    },
+    {
+     "id": "rsp-013",
+     "name": "Inferior horn of the thyroid cartilage"
+    },
+    {
+     "id": "rsp-014",
+     "name": "Arch of the cricoid cartilage"
+    },
+    {
+     "id": "rsp-015",
+     "name": "Lamina of the cricoid cartilage"
+    },
+    {
+     "id": "rsp-016",
+     "name": "Arytenoid cartilage"
+    },
+    {
+     "id": "rsp-017",
+     "name": "Muscular process of the arytenoid cartilage"
+    },
+    {
+     "id": "rsp-018",
+     "name": "Vocal process of the arytenoid cartilage"
+    },
+    {
+     "id": "rsp-019",
+     "name": "Apex of the arytenoid cartilage"
+    },
+    {
+     "id": "rsp-020",
+     "name": "Epiglottis"
+    },
+    {
+     "id": "rsp-021",
+     "name": "Thyrohyoid membrane"
+    },
+    {
+     "id": "rsp-022",
+     "name": "Median thyrohyoid ligament"
+    },
+    {
+     "id": "rsp-023",
+     "name": "Cricothyroid joint"
+    },
+    {
+     "id": "rsp-024",
+     "name": "Cricothyroid ligament"
+    },
+    {
+     "id": "rsp-025",
+     "name": "Cricotracheal ligament"
+    },
+    {
+     "id": "rsp-026",
+     "name": "Cricoarytenoid joint"
+    },
+    {
+     "id": "rsp-027",
+     "name": "Interarytenoid notch"
+    },
+    {
+     "id": "rsp-028",
+     "name": "Laryngeal inlet (laryngeal aditus)"
+    },
+    {
+     "id": "rsp-029",
+     "name": "Vestibule of the larynx"
+    },
+    {
+     "id": "rsp-030",
+     "name": "Vocal fold (larynx)"
+    },
+    {
+     "id": "rsp-031",
+     "name": "Vestibular fold (of the larynx)"
+    },
+    {
+     "id": "rsp-032",
+     "name": "Ventricle of the larynx"
+    },
+    {
+     "id": "rsp-033",
+     "name": "Infraglottic cavity"
+    },
+    {
+     "id": "rsp-034",
+     "name": "Rima glottidis"
+    },
+    {
+     "id": "rsp-035",
+     "name": "Intermembranous part of the rima glottidis"
+    },
+    {
+     "id": "rsp-036",
+     "name": "Intercartilaginous part of the rima glottidis"
+    },
+    {
+     "id": "rsp-037",
+     "name": "Cricothyroid muscle"
+    },
+    {
+     "id": "rsp-038",
+     "name": "Posterior cricoarytenoid muscle"
+    },
+    {
+     "id": "rsp-039",
+     "name": "Transverse arytenoid muscle"
+    },
+    {
+     "id": "rsp-040",
+     "name": "Oblique arytenoid muscle"
+    },
+    {
+     "id": "rsp-041",
+     "name": "Trachea"
+    },
+    {
+     "id": "rsp-042",
+     "name": "Tracheal cartilages"
+    },
+    {
+     "id": "rsp-043",
+     "name": "Annular ligaments of the trachea"
+    },
+    {
+     "id": "rsp-044",
+     "name": "Membranous wall of the trachea"
+    },
+    {
+     "id": "rsp-045",
+     "name": "Tracheal bifurcation"
+    },
+    {
+     "id": "rsp-046",
+     "name": "Right main bronchus"
+    },
+    {
+     "id": "rsp-047",
+     "name": "Left main bronchus"
+    },
+    {
+     "id": "rsp-048",
+     "name": "Base of the lung"
+    },
+    {
+     "id": "rsp-049",
+     "name": "Apex of the lung"
+    },
+    {
+     "id": "rsp-050",
+     "name": "Costal surface of the lung"
+    },
+    {
+     "id": "rsp-051",
+     "name": "Mediastinal surface of the lung"
+    },
+    {
+     "id": "rsp-052",
+     "name": "Diaphragmatic surface of the lung"
+    },
+    {
+     "id": "rsp-053",
+     "name": "Anterior border of the lung"
+    },
+    {
+     "id": "rsp-054",
+     "name": "Lingula of the left lung"
+    },
+    {
+     "id": "rsp-055",
+     "name": "Cardiac notch of the left lung"
+    },
+    {
+     "id": "rsp-056",
+     "name": "Inferior border of the left lung"
+    },
+    {
+     "id": "rsp-057",
+     "name": "Hilum of the lung"
+    },
+    {
+     "id": "rsp-058",
+     "name": "Root of the lung"
+    },
+    {
+     "id": "rsp-059",
+     "name": "Superior lobe of the lung (right, left)"
+    },
+    {
+     "id": "rsp-060",
+     "name": "Middle lobe of the right lung"
+    },
+    {
+     "id": "rsp-061",
+     "name": "Inferior lobe of the lung (right, left)"
+    },
+    {
+     "id": "rsp-062",
+     "name": "Oblique fissure of the lung"
+    },
+    {
+     "id": "rsp-063",
+     "name": "Horizontal fissure of the right lung"
+    },
+    {
+     "id": "rsp-064",
+     "name": "Pleural cavity"
+    },
+    {
+     "id": "rsp-065",
+     "name": "Pleural cupula"
+    },
+    {
+     "id": "rsp-066",
+     "name": "Visceral pleura"
+    },
+    {
+     "id": "rsp-067",
+     "name": "Parietal pleura"
+    },
+    {
+     "id": "rsp-068",
+     "name": "Mediastinal pleura"
+    },
+    {
+     "id": "rsp-069",
+     "name": "Diaphragmatic pleura"
+    },
+    {
+     "id": "rsp-070",
+     "name": "Costodiaphragmatic recess"
+    },
+    {
+     "id": "rsp-071",
+     "name": "Costomediastinal recess"
+    }
+   ]
+  },
+  {
+   "id": "urogenital",
+   "name": "Urogenital system",
+   "icon": "💧",
+   "items": [
+    {
+     "id": "urg-001",
+     "name": "Kidney (right and left)"
+    },
+    {
+     "id": "urg-002",
+     "name": "Renal hilum"
+    },
+    {
+     "id": "urg-003",
+     "name": "Renal sinus"
+    },
+    {
+     "id": "urg-004",
+     "name": "Fibrous capsule of the kidney"
+    },
+    {
+     "id": "urg-005",
+     "name": "Renal cortex"
+    },
+    {
+     "id": "urg-006",
+     "name": "Renal medulla"
+    },
+    {
+     "id": "urg-007",
+     "name": "Renal pyramid"
+    },
+    {
+     "id": "urg-008",
+     "name": "Renal papilla"
+    },
+    {
+     "id": "urg-009",
+     "name": "Renal columns"
+    },
+    {
+     "id": "urg-010",
+     "name": "Renal pelvis"
+    },
+    {
+     "id": "urg-011",
+     "name": "Major renal calyx"
+    },
+    {
+     "id": "urg-012",
+     "name": "Minor renal calyx"
+    },
+    {
+     "id": "urg-013",
+     "name": "Ureter (right, left)"
+    },
+    {
+     "id": "urg-014",
+     "name": "Urinary bladder"
+    },
+    {
+     "id": "urg-015",
+     "name": "Fundus of the bladder"
+    },
+    {
+     "id": "urg-016",
+     "name": "Neck of the bladder"
+    },
+    {
+     "id": "urg-017",
+     "name": "Trigone of the bladder"
+    },
+    {
+     "id": "urg-018",
+     "name": "Ureteral orifice"
+    },
+    {
+     "id": "urg-019",
+     "name": "Internal urethral orifice"
+    }
+   ]
+  },
+  {
+   "id": "male",
+   "name": "Male reproductive system",
+   "icon": "♂️",
+   "items": [
+    {
+     "id": "mrs-001",
+     "name": "Testicle"
+    },
+    {
+     "id": "mrs-002",
+     "name": "Tunica albuginea of testis"
+    },
+    {
+     "id": "mrs-003",
+     "name": "Epididymis"
+    },
+    {
+     "id": "mrs-004",
+     "name": "Head of epididymis"
+    },
+    {
+     "id": "mrs-005",
+     "name": "Body of epididymis"
+    },
+    {
+     "id": "mrs-006",
+     "name": "Vas deferens"
+    },
+    {
+     "id": "mrs-007",
+     "name": "Ampulla of the vas deferens"
+    },
+    {
+     "id": "mrs-008",
+     "name": "Seminal vesicle"
+    },
+    {
+     "id": "mrs-009",
+     "name": "Seminal tubercle"
+    },
+    {
+     "id": "mrs-010",
+     "name": "Spermatic cord"
+    },
+    {
+     "id": "mrs-011",
+     "name": "Prostate gland"
+    },
+    {
+     "id": "mrs-012",
+     "name": "Right (left) lobe of the prostate gland"
+    },
+    {
+     "id": "mrs-013",
+     "name": "Isthmus of the prostate gland (middle lobe)"
+    },
+    {
+     "id": "mrs-014",
+     "name": "Glans penis"
+    },
+    {
+     "id": "mrs-015",
+     "name": "Foreskin of the penis"
+    },
+    {
+     "id": "mrs-016",
+     "name": "Corpus cavernosum of the penis"
+    },
+    {
+     "id": "mrs-017",
+     "name": "Corpus spongiosum of the penis"
+    },
+    {
+     "id": "mrs-018",
+     "name": "The prostatic part of the male urethra"
+    },
+    {
+     "id": "mrs-019",
+     "name": "The membranous part of the male urethra"
+    },
+    {
+     "id": "mrs-020",
+     "name": "The spongy part of the male urethra"
+    },
+    {
+     "id": "mrs-021",
+     "name": "Scrotum"
+    },
+    {
+     "id": "mrs-022",
+     "name": "Tendinous center of perineum"
+    },
+    {
+     "id": "mrs-023",
+     "name": "Pelvic diaphragm"
+    },
+    {
+     "id": "mrs-024",
+     "name": "Ischiorectal fossa"
+    },
+    {
+     "id": "mrs-025",
+     "name": "Ischiocavernosus muscle"
+    },
+    {
+     "id": "mrs-026",
+     "name": "Bulbospongiosus muscle"
+    },
+    {
+     "id": "mrs-027",
+     "name": "Levator ani muscle"
+    },
+    {
+     "id": "mrs-028",
+     "name": "External anal sphincter"
+    }
+   ]
+  },
+  {
+   "id": "female",
+   "name": "Female reproductive system",
+   "icon": "♀️",
+   "items": [
+    {
+     "id": "frs-001",
+     "name": "Ovary"
+    },
+    {
+     "id": "frs-002",
+     "name": "Free border of ovary"
+    },
+    {
+     "id": "frs-003",
+     "name": "Mesovarian border of ovary"
+    },
+    {
+     "id": "frs-004",
+     "name": "Proper ovarian ligament"
+    },
+    {
+     "id": "frs-005",
+     "name": "Suspensory ligament of the ovary"
+    },
+    {
+     "id": "frs-006",
+     "name": "Fallopian (uterine) tube"
+    },
+    {
+     "id": "frs-007",
+     "name": "Fimbriae of uterine tube"
+    },
+    {
+     "id": "frs-008",
+     "name": "Infundibulum of uterine tube"
+    },
+    {
+     "id": "frs-009",
+     "name": "Ampulla of uterine tube"
+    },
+    {
+     "id": "frs-010",
+     "name": "Isthmus of uterine tube"
+    },
+    {
+     "id": "frs-011",
+     "name": "Body of the uterus"
+    },
+    {
+     "id": "frs-012",
+     "name": "Fundus of the uterus"
+    },
+    {
+     "id": "frs-013",
+     "name": "Cervix of uterus"
+    },
+    {
+     "id": "frs-014",
+     "name": "Supravaginal part of the cervix"
+    },
+    {
+     "id": "frs-015",
+     "name": "Vaginal part of the cervix"
+    },
+    {
+     "id": "frs-016",
+     "name": "Broad ligament of the uterus"
+    },
+    {
+     "id": "frs-017",
+     "name": "Round ligament of the uterus"
+    },
+    {
+     "id": "frs-018",
+     "name": "Posterior part of vaginal fornix"
+    },
+    {
+     "id": "frs-019",
+     "name": "Labia majora"
+    },
+    {
+     "id": "frs-020",
+     "name": "Labia minora"
+    },
+    {
+     "id": "frs-021",
+     "name": "Vestibule of the vagina"
+    },
+    {
+     "id": "frs-022",
+     "name": "Clitoris"
+    },
+    {
+     "id": "frs-023",
+     "name": "Female external urethral orifice"
+    }
+   ]
+  },
+  {
+   "id": "angiology",
+   "name": "Angiology",
+   "icon": "🫀",
+   "items": [
+    {
+     "id": "agl-001",
+     "name": "Base of the heart"
+    },
+    {
+     "id": "agl-002",
+     "name": "Apex of the heart"
+    },
+    {
+     "id": "agl-003",
+     "name": "The sternocostal (anterior) surface of the heart"
+    },
+    {
+     "id": "agl-004",
+     "name": "Diaphragmatic (inferior) surface of the heart"
+    },
+    {
+     "id": "agl-005",
+     "name": "Right atrium"
+    },
+    {
+     "id": "agl-006",
+     "name": "Left atrium"
+    },
+    {
+     "id": "agl-007",
+     "name": "Right auricle of the heart"
+    },
+    {
+     "id": "agl-008",
+     "name": "Left auricle of the heart"
+    },
+    {
+     "id": "agl-009",
+     "name": "Coronary groove of the heart"
+    },
+    {
+     "id": "agl-010",
+     "name": "Anterior interventricular groove"
+    },
+    {
+     "id": "agl-011",
+     "name": "Right ventricle of the heart"
+    },
+    {
+     "id": "agl-012",
+     "name": "Left ventricle of the heart"
+    },
+    {
+     "id": "agl-013",
+     "name": "Right atrioventricular orifice"
+    },
+    {
+     "id": "agl-014",
+     "name": "Left atrioventricular orifice"
+    },
+    {
+     "id": "agl-015",
+     "name": "Aortic orifice (in the heart)"
+    },
+    {
+     "id": "agl-016",
+     "name": "Aortic valve"
+    },
+    {
+     "id": "agl-017",
+     "name": "Pulmonary trunk orifice (in the heart)"
+    },
+    {
+     "id": "agl-018",
+     "name": "Pulmonary valve"
+    },
+    {
+     "id": "agl-019",
+     "name": "Pectinate muscles (of the atria)"
+    },
+    {
+     "id": "agl-020",
+     "name": "Fossa ovalis (atria)"
+    },
+    {
+     "id": "agl-021",
+     "name": "Opening of superior vena cava (in the heart)"
+    },
+    {
+     "id": "agl-022",
+     "name": "Opening of inferior vena cava (in the heart)"
+    },
+    {
+     "id": "agl-023",
+     "name": "Trabeculae carneae"
+    },
+    {
+     "id": "agl-024",
+     "name": "Papillary muscles"
+    },
+    {
+     "id": "agl-025",
+     "name": "Chordae tendineae"
+    },
+    {
+     "id": "agl-026",
+     "name": "Pericardium"
+    },
+    {
+     "id": "agl-027",
+     "name": "Transverse sinus of the pericardium"
+    },
+    {
+     "id": "agl-028",
+     "name": "Oblique sinus of the pericardium"
+    },
+    {
+     "id": "agl-029",
+     "name": "Right coronary artery"
+    },
+    {
+     "id": "agl-030",
+     "name": "Left coronary artery"
+    },
+    {
+     "id": "agl-031",
+     "name": "Anterior interventricular branch (of left coronary artery)"
+    },
+    {
+     "id": "agl-032",
+     "name": "Coronary sinus of the heart"
+    },
+    {
+     "id": "agl-033",
+     "name": "Pulmonary trunk"
+    },
+    {
+     "id": "agl-034",
+     "name": "Right pulmonary artery"
+    },
+    {
+     "id": "agl-035",
+     "name": "Left pulmonary artery"
+    },
+    {
+     "id": "agl-036",
+     "name": "Bulb (root) of aorta"
+    },
+    {
+     "id": "agl-037",
+     "name": "Ascending aorta"
+    },
+    {
+     "id": "agl-038",
+     "name": "Aortic arch"
+    },
+    {
+     "id": "agl-039",
+     "name": "Brachiocephalic trunk"
+    },
+    {
+     "id": "agl-040",
+     "name": "Left common carotid artery"
+    },
+    {
+     "id": "agl-041",
+     "name": "Right common carotid artery"
+    },
+    {
+     "id": "agl-042",
+     "name": "External carotid artery"
+    },
+    {
+     "id": "agl-043",
+     "name": "Superior thyroid artery"
+    },
+    {
+     "id": "agl-044",
+     "name": "Lingual artery"
+    },
+    {
+     "id": "agl-045",
+     "name": "Facial artery"
+    },
+    {
+     "id": "agl-046",
+     "name": "Occipital artery"
+    },
+    {
+     "id": "agl-047",
+     "name": "Posterior auricular artery"
+    },
+    {
+     "id": "agl-048",
+     "name": "Ascending pharyngeal artery"
+    },
+    {
+     "id": "agl-049",
+     "name": "Superficial temporal artery"
+    },
+    {
+     "id": "agl-050",
+     "name": "Maxillary artery"
+    },
+    {
+     "id": "agl-051",
+     "name": "Inferior alveolar artery"
+    },
+    {
+     "id": "agl-052",
+     "name": "Middle meningeal artery"
+    },
+    {
+     "id": "agl-053",
+     "name": "Internal carotid artery"
+    },
+    {
+     "id": "agl-054",
+     "name": "Ophthalmic artery"
+    },
+    {
+     "id": "agl-055",
+     "name": "Anterior cerebral artery"
+    },
+    {
+     "id": "agl-056",
+     "name": "Middle cerebral artery"
+    },
+    {
+     "id": "agl-057",
+     "name": "Subclavian artery"
+    },
+    {
+     "id": "agl-058",
+     "name": "Vertebral artery"
+    },
+    {
+     "id": "agl-059",
+     "name": "Basilar artery"
+    },
+    {
+     "id": "agl-060",
+     "name": "Posterior cerebral artery"
+    },
+    {
+     "id": "agl-061",
+     "name": "Cerebral arterial circle (of Willis)"
+    },
+    {
+     "id": "agl-062",
+     "name": "Internal thoracic artery"
+    },
+    {
+     "id": "agl-063",
+     "name": "Thyrocervical trunk"
+    },
+    {
+     "id": "agl-064",
+     "name": "Inferior thyroid artery"
+    },
+    {
+     "id": "agl-065",
+     "name": "Suprascapular artery"
+    },
+    {
+     "id": "agl-066",
+     "name": "Costocervical trunk"
+    },
+    {
+     "id": "agl-067",
+     "name": "Transverse cervical artery"
+    },
+    {
+     "id": "agl-068",
+     "name": "Axillary artery"
+    },
+    {
+     "id": "agl-069",
+     "name": "Lateral thoracic artery"
+    },
+    {
+     "id": "agl-070",
+     "name": "Subscapular artery"
+    },
+    {
+     "id": "agl-071",
+     "name": "Thoracodorsal artery"
+    },
+    {
+     "id": "agl-072",
+     "name": "Circumflex scapular artery"
+    },
+    {
+     "id": "agl-073",
+     "name": "Posterior circumflex humeral artery"
+    },
+    {
+     "id": "agl-074",
+     "name": "Anterior circumflex humeral artery"
+    },
+    {
+     "id": "agl-075",
+     "name": "Brachial artery"
+    },
+    {
+     "id": "agl-076",
+     "name": "Deep brachial artery"
+    },
+    {
+     "id": "agl-077",
+     "name": "Superior ulnar collateral artery"
+    },
+    {
+     "id": "agl-078",
+     "name": "Inferior ulnar collateral artery"
+    },
+    {
+     "id": "agl-079",
+     "name": "Radial artery"
+    },
+    {
+     "id": "agl-080",
+     "name": "Ulnar artery"
+    },
+    {
+     "id": "agl-081",
+     "name": "Superficial palmar arch"
+    },
+    {
+     "id": "agl-082",
+     "name": "Deep palmar arch"
+    },
+    {
+     "id": "agl-083",
+     "name": "Common palmar digital arteries"
+    },
+    {
+     "id": "agl-084",
+     "name": "Princeps pollicis artery"
+    },
+    {
+     "id": "agl-085",
+     "name": "Palmar metacarpal arteries"
+    },
+    {
+     "id": "agl-086",
+     "name": "Thoracic aorta"
+    },
+    {
+     "id": "agl-087",
+     "name": "Posterior intercostal arteries"
+    },
+    {
+     "id": "agl-088",
+     "name": "Abdominal aorta"
+    },
+    {
+     "id": "agl-089",
+     "name": "Lumbar arteries"
+    },
+    {
+     "id": "agl-090",
+     "name": "Inferior phrenic artery"
+    },
+    {
+     "id": "agl-091",
+     "name": "Celiac trunk"
+    },
+    {
+     "id": "agl-092",
+     "name": "Splenic artery"
+    },
+    {
+     "id": "agl-093",
+     "name": "Left gastroepiploic artery"
+    },
+    {
+     "id": "agl-094",
+     "name": "Left gastric artery"
+    },
+    {
+     "id": "agl-095",
+     "name": "Common hepatic artery"
+    },
+    {
+     "id": "agl-096",
+     "name": "Proper hepatic artery"
+    },
+    {
+     "id": "agl-097",
+     "name": "Gastroduodenal artery"
+    },
+    {
+     "id": "agl-098",
+     "name": "Right gastroepiploic artery"
+    },
+    {
+     "id": "agl-099",
+     "name": "Superior mesenteric artery"
+    },
+    {
+     "id": "agl-100",
+     "name": "Jejunal and ileal arteries"
+    },
+    {
+     "id": "agl-101",
+     "name": "Ileocolic artery"
+    },
+    {
+     "id": "agl-102",
+     "name": "Right colic artery"
+    },
+    {
+     "id": "agl-103",
+     "name": "Middle colic artery"
+    },
+    {
+     "id": "agl-104",
+     "name": "Inferior mesenteric artery"
+    },
+    {
+     "id": "agl-105",
+     "name": "Left colic artery"
+    },
+    {
+     "id": "agl-106",
+     "name": "Sigmoid arteries"
+    },
+    {
+     "id": "agl-107",
+     "name": "Superior rectal artery"
+    },
+    {
+     "id": "agl-108",
+     "name": "Middle suprarenal artery"
+    },
+    {
+     "id": "agl-109",
+     "name": "Renal artery"
+    },
+    {
+     "id": "agl-110",
+     "name": "Inferior suprarenal artery"
+    },
+    {
+     "id": "agl-111",
+     "name": "Testicular (ovarian) artery"
+    },
+    {
+     "id": "agl-112",
+     "name": "Common iliac artery"
+    },
+    {
+     "id": "agl-113",
+     "name": "Internal iliac artery"
+    },
+    {
+     "id": "agl-114",
+     "name": "Superior gluteal artery"
+    },
+    {
+     "id": "agl-115",
+     "name": "Umbilical artery"
+    },
+    {
+     "id": "agl-116",
+     "name": "Obturator artery"
+    },
+    {
+     "id": "agl-117",
+     "name": "Uterine artery"
+    },
+    {
+     "id": "agl-118",
+     "name": "Vesical arteries"
+    },
+    {
+     "id": "agl-119",
+     "name": "External iliac artery"
+    },
+    {
+     "id": "agl-120",
+     "name": "Inferior epigastric artery"
+    },
+    {
+     "id": "agl-121",
+     "name": "Femoral artery"
+    },
+    {
+     "id": "agl-122",
+     "name": "Deep femoral artery"
+    },
+    {
+     "id": "agl-123",
+     "name": "Medial circumflex femoral artery"
+    },
+    {
+     "id": "agl-124",
+     "name": "Lateral circumflex femoral artery"
+    },
+    {
+     "id": "agl-125",
+     "name": "Descending genicular artery"
+    },
+    {
+     "id": "agl-126",
+     "name": "Popliteal artery"
+    },
+    {
+     "id": "agl-127",
+     "name": "Middle genicular artery"
+    },
+    {
+     "id": "agl-128",
+     "name": "Posterior tibial artery"
+    },
+    {
+     "id": "agl-129",
+     "name": "Lateral plantar artery"
+    },
+    {
+     "id": "agl-130",
+     "name": "Medial plantar artery"
+    },
+    {
+     "id": "agl-131",
+     "name": "Anterior tibial artery"
+    },
+    {
+     "id": "agl-132",
+     "name": "Dorsal artery of the foot"
+    },
+    {
+     "id": "agl-133",
+     "name": "Dorsal arterial arch (foot)"
+    },
+    {
+     "id": "agl-134",
+     "name": "Superior vena cava"
+    },
+    {
+     "id": "agl-135",
+     "name": "Azygos vein"
+    },
+    {
+     "id": "agl-136",
+     "name": "Hemiazygos vein"
+    },
+    {
+     "id": "agl-137",
+     "name": "Accessory hemiazygos vein"
+    },
+    {
+     "id": "agl-138",
+     "name": "Posterior intercostal veins"
+    },
+    {
+     "id": "agl-139",
+     "name": "Right brachiocephalic vein"
+    },
+    {
+     "id": "agl-140",
+     "name": "Left brachiocephalic vein"
+    },
+    {
+     "id": "agl-141",
+     "name": "Internal jugular vein"
+    },
+    {
+     "id": "agl-142",
+     "name": "External jugular vein"
+    },
+    {
+     "id": "agl-143",
+     "name": "Subclavian vein"
+    },
+    {
+     "id": "agl-144",
+     "name": "Cephalic vein"
+    },
+    {
+     "id": "agl-145",
+     "name": "Basilic vein"
+    },
+    {
+     "id": "agl-146",
+     "name": "Axillary vein"
+    },
+    {
+     "id": "agl-147",
+     "name": "Brachial vein"
+    },
+    {
+     "id": "agl-148",
+     "name": "Ulnar vein"
+    },
+    {
+     "id": "agl-149",
+     "name": "Radial vein"
+    },
+    {
+     "id": "agl-150",
+     "name": "Inferior vena cava"
+    },
+    {
+     "id": "agl-151",
+     "name": "Lumbar veins"
+    },
+    {
+     "id": "agl-152",
+     "name": "Testicular (ovarian) vein"
+    },
+    {
+     "id": "agl-153",
+     "name": "Renal vein"
+    },
+    {
+     "id": "agl-154",
+     "name": "Suprarenal vein"
+    },
+    {
+     "id": "agl-155",
+     "name": "Portal vein"
+    },
+    {
+     "id": "agl-156",
+     "name": "Superior mesenteric vein"
+    },
+    {
+     "id": "agl-157",
+     "name": "Inferior mesenteric vein"
+    },
+    {
+     "id": "agl-158",
+     "name": "Splenic vein"
+    },
+    {
+     "id": "agl-159",
+     "name": "Common iliac vein"
+    },
+    {
+     "id": "agl-160",
+     "name": "Internal iliac vein"
+    },
+    {
+     "id": "agl-161",
+     "name": "External iliac vein"
+    },
+    {
+     "id": "agl-162",
+     "name": "Great saphenous vein"
+    },
+    {
+     "id": "agl-163",
+     "name": "Small saphenous vein"
+    },
+    {
+     "id": "agl-164",
+     "name": "Femoral vein"
+    },
+    {
+     "id": "agl-165",
+     "name": "Popliteal vein"
+    },
+    {
+     "id": "agl-166",
+     "name": "Anterior tibial vein"
+    },
+    {
+     "id": "agl-167",
+     "name": "Posterior tibial vein"
+    }
+   ]
+  },
+  {
+   "id": "lymphatic",
+   "name": "Lymphatic system",
+   "icon": "🧬",
+   "items": [
+    {
+     "id": "lym-001",
+     "name": "Thoracic duct"
+    },
+    {
+     "id": "lym-002",
+     "name": "Submandibular lymph nodes"
+    },
+    {
+     "id": "lym-003",
+     "name": "Bronchopulmonary lymph nodes"
+    },
+    {
+     "id": "lym-004",
+     "name": "Lumbar lymph nodes"
+    },
+    {
+     "id": "lym-005",
+     "name": "Left gastric lymph nodes"
+    },
+    {
+     "id": "lym-006",
+     "name": "Right gastric lymph nodes"
+    },
+    {
+     "id": "lym-007",
+     "name": "Left gastroepiploic lymph nodes"
+    },
+    {
+     "id": "lym-008",
+     "name": "Right gastroepiploic lymph nodes"
+    },
+    {
+     "id": "lym-009",
+     "name": "Superior mesenteric lymph nodes"
+    },
+    {
+     "id": "lym-010",
+     "name": "Axillary lymph nodes"
+    },
+    {
+     "id": "lym-011",
+     "name": "Inguinal lymph nodes"
+    }
+   ]
+  },
+  {
+   "id": "immune",
+   "name": "Immune system",
+   "icon": "🛡️",
+   "items": [
+    {
+     "id": "imm-001",
+     "name": "Thymus"
+    },
+    {
+     "id": "imm-002",
+     "name": "Palatine tonsil"
+    },
+    {
+     "id": "imm-003",
+     "name": "Pharyngeal tonsil"
+    },
+    {
+     "id": "imm-004",
+     "name": "Lingual tonsil"
+    },
+    {
+     "id": "imm-005",
+     "name": "Appendix"
+    },
+    {
+     "id": "imm-006",
+     "name": "Spleen"
+    },
+    {
+     "id": "imm-007",
+     "name": "Hilum of the spleen"
+    }
+   ]
+  },
+  {
+   "id": "endocrine",
+   "name": "Endocrine glands",
+   "icon": "⚗️",
+   "items": [
+    {
+     "id": "end-001",
+     "name": "Right lobe of the thyroid gland"
+    },
+    {
+     "id": "end-002",
+     "name": "Left lobe of the thyroid gland"
+    },
+    {
+     "id": "end-003",
+     "name": "Isthmus of the thyroid gland"
+    },
+    {
+     "id": "end-004",
+     "name": "Adrenal gland (left, right)"
+    }
+   ]
+  },
+  {
+   "id": "cns",
+   "name": "Central nervous system",
+   "icon": "🧠",
+   "items": [
+    {
+     "id": "cns-001",
+     "name": "Anterior median fissure of the spinal cord"
+    },
+    {
+     "id": "cns-002",
+     "name": "Posterior median sulcus of the spinal cord"
+    },
+    {
+     "id": "cns-003",
+     "name": "Anterior funiculus of the spinal cord"
+    },
+    {
+     "id": "cns-004",
+     "name": "Lateral funiculus of the spinal cord"
+    },
+    {
+     "id": "cns-005",
+     "name": "Posterior funiculus of the spinal cord"
+    },
+    {
+     "id": "cns-006",
+     "name": "Anterior horn of the spinal cord"
+    },
+    {
+     "id": "cns-007",
+     "name": "Posterior horn of the spinal cord"
+    },
+    {
+     "id": "cns-008",
+     "name": "Falx cerebri"
+    },
+    {
+     "id": "cns-009",
+     "name": "Tentorium cerebelli"
+    },
+    {
+     "id": "cns-010",
+     "name": "Superior sagittal sinus (of the dura mater)"
+    },
+    {
+     "id": "cns-011",
+     "name": "Inferior sagittal sinus"
+    },
+    {
+     "id": "cns-012",
+     "name": "Transverse sinus"
+    },
+    {
+     "id": "cns-013",
+     "name": "Sigmoid sinus"
+    }
+   ]
+  }
+ ]
+}
