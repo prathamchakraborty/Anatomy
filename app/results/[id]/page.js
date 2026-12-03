@@ -32,6 +32,14 @@ function optionTag(row, key) {
   return "";
 }
 
+const fmt = (n) => String(Math.round(Number(n) * 100) / 100);
+function marksOf(r) {
+  const n = Math.max(r.correct.length, 1);
+  const right = r.selected.filter((k) => r.correct.includes(k)).length;
+  const wrong = r.selected.length - right;
+  return Math.max(0, (right - wrong) / n);
+}
+
 function Results() {
   const { id } = useParams();
   const [attempt, setAttempt] = useState(null);
@@ -66,7 +74,8 @@ function Results() {
   const seconds = attempt.submitted_at
     ? Math.max(0, Math.round((new Date(attempt.submitted_at) - new Date(attempt.started_at)) / 1000))
     : null;
-  const shown = tab === "wrong" ? rows.filter((r) => !r.is_correct) : rows;
+  const notFull = rows.filter((r) => marksOf(r) < 1);
+  const shown = tab === "wrong" ? notFull : rows;
 
   return (
     <>
@@ -75,14 +84,16 @@ function Results() {
           <h1>{attempt.tests?.title || "Results"}</h1>
           <div className="muted">Review your answers below.</div>
         </div>
+        <div className="score-corner">
+          <div className="score-big">{pct}%</div>
+          <div className="muted small">{fmt(attempt.score)} / {attempt.total} marks</div>
+        </div>
       </div>
 
       <div className="card score-card">
         <div>
-          <div className="score-big">{pct}%</div>
-          <div className="muted small">
-            {attempt.score} of {attempt.total} correct
-          </div>
+          <div style={{ fontWeight: 800, fontSize: "1.6rem" }}>{fmt(attempt.score)} of {attempt.total}</div>
+          <div className="muted small">marks (partial credit per correct answer)</div>
         </div>
         {seconds !== null && (
           <div>
@@ -107,7 +118,7 @@ function Results() {
           All ({rows.length})
         </button>
         <button className={`btn ${tab === "wrong" ? "active" : ""}`} onClick={() => setTab("wrong")}>
-          Incorrect ({rows.filter((r) => !r.is_correct).length})
+          Not full marks ({notFull.length})
         </button>
       </div>
 
@@ -120,8 +131,14 @@ function Results() {
               Question {r.pos}
               {r.topic ? ` · ${r.topic}` : ""}
             </span>
-            <span className={r.is_correct ? "verdict-ok" : "verdict-bad"}>
-              {r.is_correct ? "Correct" : r.selected.length ? "Incorrect" : "Unanswered"}
+            <span className={marksOf(r) >= 1 ? "verdict-ok" : "verdict-bad"}>
+              {marksOf(r) >= 1
+                ? "Correct"
+                : marksOf(r) > 0
+                ? `Partial · ${Math.round(marksOf(r) * 100)}%`
+                : r.selected.length
+                ? "Incorrect"
+                : "Unanswered"}
             </span>
           </div>
           <div className="q-text">{r.body}</div>

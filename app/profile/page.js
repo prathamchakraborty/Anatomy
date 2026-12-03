@@ -168,7 +168,7 @@ function Profile() {
                       <td>{x.tests?.title || "Test"}</td>
                       <td>{new Date(x.submitted_at).toLocaleString()}</td>
                       <td>
-                        {x.score}/{x.total} ({pctOf(x.score, x.total)}%)
+                        {Math.round(Number(x.score) * 10) / 10}/{x.total} ({pctOf(x.score, x.total)}%)
                       </td>
                       <td>
                         <Link href={`/results/${x.id}`}>Review</Link>
