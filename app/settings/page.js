@@ -35,7 +35,14 @@ function Settings() {
     setTheme(saveTheme(next));
   }
 
+  function wipeDrafts() {
+    try {
+      Object.keys(localStorage).filter((k) => k.startsWith("anatomycbt:")).forEach((k) => localStorage.removeItem(k));
+    } catch {}
+  }
+
   async function signOut() {
+    wipeDrafts();
     await getSupabase().auth.signOut();
     router.replace("/login");
   }
@@ -53,6 +60,7 @@ function Settings() {
     const { error: e } = await getSupabase().rpc("clear_my_data");
     setBusy(false);
     if (e) return setError(e.message);
+    wipeDrafts();
     setConfirm(null);
     setMsg("Done. All your test attempts and spotting results were cleared.");
   }
@@ -66,6 +74,7 @@ function Settings() {
       setBusy(false);
       return setError(e.message);
     }
+    wipeDrafts();
     await sb.auth.signOut({ scope: "local" }).catch(() => {});
     router.replace("/login");
   }

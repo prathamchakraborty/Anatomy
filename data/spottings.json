@@ -3244,6 +3244,772 @@
     {
      "id": "cns-013",
      "name": "Sigmoid sinus"
+    },
+    {
+     "id": "cns-014",
+     "name": "Superior petrosal sinus"
+    },
+    {
+     "id": "cns-015",
+     "name": "Cavernous sinus"
+    },
+    {
+     "id": "cns-016",
+     "name": "Pyramid of the medulla oblongata"
+    },
+    {
+     "id": "cns-017",
+     "name": "Pyramidal decussation"
+    },
+    {
+     "id": "cns-018",
+     "name": "Olive of the medulla oblongata"
+    },
+    {
+     "id": "cns-019",
+     "name": "Basilar groove (pons)"
+    },
+    {
+     "id": "cns-020",
+     "name": "Middle cerebellar peduncle"
+    },
+    {
+     "id": "cns-021",
+     "name": "Inferior cerebellar peduncle"
+    },
+    {
+     "id": "cns-022",
+     "name": "Superior cerebellar peduncle"
+    },
+    {
+     "id": "cns-023",
+     "name": "Posterior part (tegmentum) of pons"
+    },
+    {
+     "id": "cns-024",
+     "name": "Trapezoid body (on the cross-section of pons)"
+    },
+    {
+     "id": "cns-025",
+     "name": "Anterior (basilar) part of the pons"
+    },
+    {
+     "id": "cns-026",
+     "name": "IV ventricle (on sagittal section)"
+    },
+    {
+     "id": "cns-027",
+     "name": "Rhomboid fossa"
+    },
+    {
+     "id": "cns-028",
+     "name": "Lateral recess (IV ventricle)"
+    },
+    {
+     "id": "cns-029",
+     "name": "Median groove (rhomboid fossa)"
+    },
+    {
+     "id": "cns-030",
+     "name": "Medial eminence (rhomboid fossa)"
+    },
+    {
+     "id": "cns-031",
+     "name": "Facial colliculus (rhomboid fossa)"
+    },
+    {
+     "id": "cns-032",
+     "name": "Sulcus limitans (rhomboid fossa)"
+    },
+    {
+     "id": "cns-033",
+     "name": "Vestibular area (rhomboid fossa)"
+    },
+    {
+     "id": "cns-034",
+     "name": "Medullary stria of fourth ventricle (rhomboid fossa)"
+    },
+    {
+     "id": "cns-035",
+     "name": "Hypoglossal trigone (rhomboid fossa)"
+    },
+    {
+     "id": "cns-036",
+     "name": "Vagal trigone (rhomboid fossa)"
+    },
+    {
+     "id": "cns-037",
+     "name": "Superior medullary velum"
+    },
+    {
+     "id": "cns-038",
+     "name": "Inferior medullary velum"
+    },
+    {
+     "id": "cns-039",
+     "name": "Cerebellar hemisphere"
+    },
+    {
+     "id": "cns-040",
+     "name": "Arbor vitae (\"Tree of Life\") (on a section of the cerebellum)"
+    },
+    {
+     "id": "cns-041",
+     "name": "Dentate nucleus (on section of the cerebellum)"
+    },
+    {
+     "id": "cns-042",
+     "name": "Cerebral crus"
+    },
+    {
+     "id": "cns-043",
+     "name": "Interpeduncular fossa (midbrain)"
+    },
+    {
+     "id": "cns-044",
+     "name": "Posterior perforated substance"
+    },
+    {
+     "id": "cns-045",
+     "name": "Anterior part (base) of the midbrain"
+    },
+    {
+     "id": "cns-046",
+     "name": "Posterior part (tegmentum) of the midbrain"
+    },
+    {
+     "id": "cns-047",
+     "name": "Tectum of the midbrain (quadrigeminal plate)"
+    },
+    {
+     "id": "cns-048",
+     "name": "Superior colliculus of the midbrain"
+    },
+    {
+     "id": "cns-049",
+     "name": "Inferior colliculi of the midbrain"
+    },
+    {
+     "id": "cns-050",
+     "name": "Brachium of inferior colliculus"
+    },
+    {
+     "id": "cns-051",
+     "name": "Brachium of superior colliculus"
+    },
+    {
+     "id": "cns-052",
+     "name": "Cerebral aqueduct (on section of midbrain)"
+    },
+    {
+     "id": "cns-053",
+     "name": "Red nucleus (on a section of the midbrain)"
+    },
+    {
+     "id": "cns-054",
+     "name": "Substantia nigra (on a section of the midbrain)"
+    },
+    {
+     "id": "cns-055",
+     "name": "Diencephalon"
+    },
+    {
+     "id": "cns-056",
+     "name": "Epithalamic commissure (posterior commissure of the diencephalon)"
+    },
+    {
+     "id": "cns-057",
+     "name": "Pineal body"
+    },
+    {
+     "id": "cns-058",
+     "name": "Thalamus"
+    },
+    {
+     "id": "cns-059",
+     "name": "Medial geniculate body"
+    },
+    {
+     "id": "cns-060",
+     "name": "Lateral geniculate body"
+    },
+    {
+     "id": "cns-061",
+     "name": "Optic chiasm"
+    },
+    {
+     "id": "cns-062",
+     "name": "Mammillary body"
+    },
+    {
+     "id": "cns-063",
+     "name": "Tuber cinereum (hypothalamus)"
+    },
+    {
+     "id": "cns-064",
+     "name": "Infundibulum (hypothalamus)"
+    },
+    {
+     "id": "cns-065",
+     "name": "III ventricle"
+    },
+    {
+     "id": "cns-066",
+     "name": "Hypothalamic sulcus"
+    },
+    {
+     "id": "cns-067",
+     "name": "Interventricular foramen"
+    },
+    {
+     "id": "cns-068",
+     "name": "Longitudinal cerebral fissure"
+    },
+    {
+     "id": "cns-069",
+     "name": "Transverse cerebral fissure"
+    },
+    {
+     "id": "cns-070",
+     "name": "Lateral cerebral fossa"
+    },
+    {
+     "id": "cns-071",
+     "name": "Central sulcus of the cerebral hemisphere"
+    },
+    {
+     "id": "cns-072",
+     "name": "Lateral sulcus of the cerebral hemisphere"
+    },
+    {
+     "id": "cns-073",
+     "name": "Precentral sulcus"
+    },
+    {
+     "id": "cns-074",
+     "name": "Superior frontal sulcus"
+    },
+    {
+     "id": "cns-075",
+     "name": "Inferior frontal sulcus"
+    },
+    {
+     "id": "cns-076",
+     "name": "Postcentral sulcus"
+    },
+    {
+     "id": "cns-077",
+     "name": "Intraparietal sulcus"
+    },
+    {
+     "id": "cns-078",
+     "name": "Superior temporal sulcus"
+    },
+    {
+     "id": "cns-079",
+     "name": "Inferior temporal sulcus"
+    },
+    {
+     "id": "cns-080",
+     "name": "Sulcus of the corpus callosum"
+    },
+    {
+     "id": "cns-081",
+     "name": "Cingulate sulcus"
+    },
+    {
+     "id": "cns-082",
+     "name": "Parieto-occipital sulcus"
+    },
+    {
+     "id": "cns-083",
+     "name": "Calcarine sulcus"
+    },
+    {
+     "id": "cns-084",
+     "name": "Hippocampal sulcus"
+    },
+    {
+     "id": "cns-085",
+     "name": "Collateral sulcus"
+    },
+    {
+     "id": "cns-086",
+     "name": "Occipitotemporal sulcus"
+    },
+    {
+     "id": "cns-087",
+     "name": "Olfactory sulcus"
+    },
+    {
+     "id": "cns-088",
+     "name": "Orbital sulci"
+    },
+    {
+     "id": "cns-089",
+     "name": "Precentral gyrus"
+    },
+    {
+     "id": "cns-090",
+     "name": "Superior frontal gyrus"
+    },
+    {
+     "id": "cns-091",
+     "name": "Middle frontal gyrus"
+    },
+    {
+     "id": "cns-092",
+     "name": "Inferior frontal gyrus"
+    },
+    {
+     "id": "cns-093",
+     "name": "Postcentral gyrus"
+    },
+    {
+     "id": "cns-094",
+     "name": "Superior parietal lobule"
+    },
+    {
+     "id": "cns-095",
+     "name": "Inferior parietal lobule"
+    },
+    {
+     "id": "cns-096",
+     "name": "Superior temporal gyrus"
+    },
+    {
+     "id": "cns-097",
+     "name": "Middle temporal gyrus"
+    },
+    {
+     "id": "cns-098",
+     "name": "Inferior temporal gyrus"
+    },
+    {
+     "id": "cns-099",
+     "name": "Gyri of insula"
+    },
+    {
+     "id": "cns-100",
+     "name": "Insular lobe of the cerebrum (insula)"
+    },
+    {
+     "id": "cns-101",
+     "name": "Cingulate gyrus"
+    },
+    {
+     "id": "cns-102",
+     "name": "Isthmus of the cingulate gyrus"
+    },
+    {
+     "id": "cns-103",
+     "name": "Paracentral lobule"
+    },
+    {
+     "id": "cns-104",
+     "name": "Precuneus"
+    },
+    {
+     "id": "cns-105",
+     "name": "Cuneus"
+    },
+    {
+     "id": "cns-106",
+     "name": "Parahippocampal gyrus"
+    },
+    {
+     "id": "cns-107",
+     "name": "Uncus"
+    },
+    {
+     "id": "cns-108",
+     "name": "Lingual gyrus"
+    },
+    {
+     "id": "cns-109",
+     "name": "Medial occipitotemporal gyrus"
+    },
+    {
+     "id": "cns-110",
+     "name": "Lateral occipitotemporal gyrus"
+    },
+    {
+     "id": "cns-111",
+     "name": "Rectus gyrus"
+    },
+    {
+     "id": "cns-112",
+     "name": "Olfactory bulb"
+    },
+    {
+     "id": "cns-113",
+     "name": "Olfactory tract"
+    },
+    {
+     "id": "cns-114",
+     "name": "Olfactory triangle"
+    },
+    {
+     "id": "cns-115",
+     "name": "Anterior perforated substance"
+    },
+    {
+     "id": "cns-116",
+     "name": "Corpus callosum"
+    },
+    {
+     "id": "cns-117",
+     "name": "Splenium of the corpus callosum"
+    },
+    {
+     "id": "cns-118",
+     "name": "Trunk of the corpus callosum"
+    },
+    {
+     "id": "cns-119",
+     "name": "Genu of the corpus callosum"
+    },
+    {
+     "id": "cns-120",
+     "name": "Rostrum of the corpus callosum"
+    },
+    {
+     "id": "cns-121",
+     "name": "Anterior commissure (of the brain)"
+    },
+    {
+     "id": "cns-122",
+     "name": "Fornix (brain)"
+    },
+    {
+     "id": "cns-123",
+     "name": "Septum pellucidum (of the brain)"
+    },
+    {
+     "id": "cns-124",
+     "name": "Central part of the lateral ventricle"
+    },
+    {
+     "id": "cns-125",
+     "name": "Anterior horn of the lateral ventricle"
+    },
+    {
+     "id": "cns-126",
+     "name": "Posterior horn of the lateral ventricle"
+    },
+    {
+     "id": "cns-127",
+     "name": "Inferior horn of the lateral ventricle"
+    },
+    {
+     "id": "cns-128",
+     "name": "Collateral eminence of the lateral ventricle"
+    },
+    {
+     "id": "cns-129",
+     "name": "Head of the caudate nucleus"
+    },
+    {
+     "id": "cns-130",
+     "name": "Body of the caudate nucleus"
+    },
+    {
+     "id": "cns-131",
+     "name": "Tail of the caudate nucleus"
+    },
+    {
+     "id": "cns-132",
+     "name": "Lentiform nucleus"
+    },
+    {
+     "id": "cns-133",
+     "name": "Claustrum"
+    },
+    {
+     "id": "cns-134",
+     "name": "Extreme capsule (the telencephalon)"
+    },
+    {
+     "id": "cns-135",
+     "name": "External capsule (telencephalon)"
+    },
+    {
+     "id": "cns-136",
+     "name": "Internal capsule (telencephalon)"
+    },
+    {
+     "id": "cns-137",
+     "name": "Anterior limb of the internal capsule"
+    },
+    {
+     "id": "cns-138",
+     "name": "Genu of the Internal capsule"
+    },
+    {
+     "id": "cns-139",
+     "name": "Posterior limb of the internal capsule"
+    }
+   ]
+  },
+  {
+   "id": "pns",
+   "name": "Peripheral nervous system",
+   "icon": "⚡",
+   "items": [
+    {
+     "id": "pns-001",
+     "name": "Optic nerve (II pair)"
+    },
+    {
+     "id": "pns-002",
+     "name": "Oculomotor nerve (III pair)"
+    },
+    {
+     "id": "pns-003",
+     "name": "Trochlear nerve (IV pair)"
+    },
+    {
+     "id": "pns-004",
+     "name": "Trigeminal nerve (V pair)"
+    },
+    {
+     "id": "pns-005",
+     "name": "Trigeminal ganglion"
+    },
+    {
+     "id": "pns-006",
+     "name": "Ophthalmic nerve"
+    },
+    {
+     "id": "pns-007",
+     "name": "Maxillary nerve"
+    },
+    {
+     "id": "pns-008",
+     "name": "Mandibular nerve"
+    },
+    {
+     "id": "pns-009",
+     "name": "Auriculotemporal nerve"
+    },
+    {
+     "id": "pns-010",
+     "name": "Lingual nerve"
+    },
+    {
+     "id": "pns-011",
+     "name": "Inferior alveolar nerve"
+    },
+    {
+     "id": "pns-012",
+     "name": "Abducens nerve (VI pair)"
+    },
+    {
+     "id": "pns-013",
+     "name": "Facial nerve (intermediate facial nerve, VII pair)"
+    },
+    {
+     "id": "pns-014",
+     "name": "Glossopharyngeal nerve (IX pair)"
+    },
+    {
+     "id": "pns-015",
+     "name": "Vagus nerve (X pair)"
+    },
+    {
+     "id": "pns-016",
+     "name": "Superior laryngeal nerve"
+    },
+    {
+     "id": "pns-017",
+     "name": "Recurrent laryngeal nerve"
+    },
+    {
+     "id": "pns-018",
+     "name": "Anterior vagal trunk"
+    },
+    {
+     "id": "pns-019",
+     "name": "Posterior vagal trunk"
+    },
+    {
+     "id": "pns-020",
+     "name": "Accessory nerve (XI pair)"
+    },
+    {
+     "id": "pns-021",
+     "name": "Hypoglossal nerve (XII pair)"
+    },
+    {
+     "id": "pns-022",
+     "name": "Phrenic nerve"
+    },
+    {
+     "id": "pns-023",
+     "name": "Musculocutaneous nerve"
+    },
+    {
+     "id": "pns-024",
+     "name": "Ulnar nerve"
+    },
+    {
+     "id": "pns-025",
+     "name": "Radial nerve"
+    },
+    {
+     "id": "pns-026",
+     "name": "Axillary nerve"
+    },
+    {
+     "id": "pns-027",
+     "name": "Lateral femoral cutaneous nerve"
+    },
+    {
+     "id": "pns-028",
+     "name": "Femoral nerve"
+    },
+    {
+     "id": "pns-029",
+     "name": "Obturator nerve"
+    },
+    {
+     "id": "pns-030",
+     "name": "Sciatic nerve"
+    },
+    {
+     "id": "pns-031",
+     "name": "Common fibular nerve"
+    },
+    {
+     "id": "pns-032",
+     "name": "Deep fibular nerve"
+    },
+    {
+     "id": "pns-033",
+     "name": "Superficial fibular nerve"
+    },
+    {
+     "id": "pns-034",
+     "name": "Tibial nerve"
+    },
+    {
+     "id": "pns-035",
+     "name": "Medial plantar nerve"
+    },
+    {
+     "id": "pns-036",
+     "name": "Lateral plantar nerve"
+    },
+    {
+     "id": "pns-037",
+     "name": "Sympathetic trunk"
+    },
+    {
+     "id": "pns-038",
+     "name": "Ganglia of the sympathetic trunk"
+    },
+    {
+     "id": "pns-039",
+     "name": "Interganglionic branches of the sympathetic trunk"
+    },
+    {
+     "id": "pns-040",
+     "name": "Greater splanchnic nerve"
+    },
+    {
+     "id": "pns-041",
+     "name": "Lesser splanchnic nerve"
+    },
+    {
+     "id": "pns-042",
+     "name": "Celiac ganglia (celiac plexus)"
+    }
+   ]
+  },
+  {
+   "id": "sense",
+   "name": "Sense organs",
+   "icon": "👁️",
+   "items": [
+    {
+     "id": "sns-001",
+     "name": "Sclera of the eyeball"
+    },
+    {
+     "id": "sns-002",
+     "name": "Cornea"
+    },
+    {
+     "id": "sns-003",
+     "name": "Ciliary body (on a section of the eyeball)"
+    },
+    {
+     "id": "sns-004",
+     "name": "Iris (on a section of the eyeball)"
+    },
+    {
+     "id": "sns-005",
+     "name": "Pupil"
+    },
+    {
+     "id": "sns-006",
+     "name": "Retina (on a section of the eyeball)"
+    },
+    {
+     "id": "sns-007",
+     "name": "Lens (on a section of the eyeball)"
+    },
+    {
+     "id": "sns-008",
+     "name": "Vitreous body (on a section of the eyeball)"
+    },
+    {
+     "id": "sns-009",
+     "name": "Lateral rectus muscle of the eye"
+    },
+    {
+     "id": "sns-010",
+     "name": "Superior rectus muscle of the eye"
+    },
+    {
+     "id": "sns-011",
+     "name": "Upper eyelid"
+    },
+    {
+     "id": "sns-012",
+     "name": "Lower eyelid"
+    },
+    {
+     "id": "sns-013",
+     "name": "Superior conjunctival sac"
+    },
+    {
+     "id": "sns-014",
+     "name": "Inferior conjunctival sac"
+    },
+    {
+     "id": "sns-015",
+     "name": "Lacrimal gland"
+    },
+    {
+     "id": "sns-016",
+     "name": "Helix of the auricle"
+    },
+    {
+     "id": "sns-017",
+     "name": "Antihelix"
+    },
+    {
+     "id": "sns-018",
+     "name": "Tragus"
+    },
+    {
+     "id": "sns-019",
+     "name": "Antitragus"
+    },
+    {
+     "id": "sns-020",
+     "name": "Lobule (auricle)"
     }
    ]
   }
