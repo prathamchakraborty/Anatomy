@@ -66,6 +66,7 @@ export default function Nav() {
             <>
               {item("/tests", "Tests")}
               {item("/spotting", "Spotting")}
+              {item("/atlas", "Atlas")}
               {item("/profile", "Profile")}
               {item("/settings", "Settings")}
             </>
